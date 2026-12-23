@@ -121,13 +121,53 @@ it said "Yes" to blinding too easily.
 ## Second task: TIDieR (how clearly do trials describe the treatment?)
 
 Our two physiotherapists independently rated 40 trials on the 12 TIDieR items, from the full paper
-([`annotation/`](annotation/)).
+([`annotation/`](annotation/)). Results are made by [`src/tidier_analysis.py`](src/tidier_analysis.py):
 
-- Agreement between the two raters on the total score: **ICC 0.76** (good).
-- On average, **71%** of the treatment description is complete.
-- Items most often not reported (of 40): Modifications 34, How well (actual) 7, Tailoring 3, Who provided 2.
-- Main finding: most trials never say whether the treatment was changed during the study. The raters mostly
-  disagree only between "complete" and "partial". 139 disagreements go to consensus.
+```bash
+python3 src/tidier_analysis.py   # standard library only, reads annotation/TIDieR_40trials_independent_merged.xlsx
+```
+
+Scoring: Complete = 2, Partial = 1, Unclear = 1, Not reported = 0 (total 0–24 per trial). ICC(2,1) on the total
+score, linear-weighted Cohen's κ on items, 5,000 trial-level bootstrap resamples (seed 2026) for 95% CIs.
+
+| Subset | Trials | Total-score ICC [95% CI] | Weighted κ [95% CI] | Exact item agreement | Mean completeness |
+|---|---|---|---|---|---|
+| **All independent ratings** | **40** | **0.76** [0.59, 0.86] | **0.58** [0.52, 0.63] | **71.0%** (341/480) | **72.5%** [69.9, 75.0] |
+| Batch 1 (calibration) | 10 | 0.61 [−0.13, 0.89] | 0.59 [0.51, 0.66] | 72.5% | 73.8% |
+| Batch 2 | 17 | 0.90 [0.77, 0.95] | 0.57 [0.46, 0.66] | 68.6% | 71.8% |
+| Batch 3 (new, Dec 2026) | 13 | 0.63 [0.19, 0.83] | 0.59 [0.51, 0.67] | 73.1% | 72.6% |
+
+<details>
+<summary>Per-item results (40 trials)</summary>
+
+| # | TIDieR item | Not reported (rater 1 / rater 2) | Completeness | Exact agreement | Weighted κ |
+|---|---|---|---|---|---|
+| 1 | Brief name | 0 / 0 | 100.0% | 100.0% | – (no variation) |
+| 2 | Why | 0 / 0 | 94.4% | 77.5% | 0.00 |
+| 3 | What: materials | 0 / 1 | 65.6% | 65.0% | 0.20 |
+| 4 | What: procedures | 0 / 0 | 66.2% | 60.0% | 0.13 |
+| 5 | Who provided | 2 / 3 | 56.2% | 65.0% | 0.30 |
+| 6 | How | 0 / 0 | 93.1% | 72.5% | 0.00 |
+| 7 | Where | 0 / 0 | 91.9% | 72.5% | 0.08 |
+| 8 | When and how much | 0 / 0 | 71.9% | 65.0% | 0.35 |
+| 9 | Tailoring | 3 / 2 | 69.0% | 70.0% | 0.58 |
+| 10 | Modifications | 34 / 21 | 21.2% | 65.0% | 0.49 |
+| 11 | How well: planned | 3 / 5 | 76.9% | 67.5% | 0.51 |
+| 12 | How well: actual | 7 / 6 | 63.8% | 72.5% | 0.67 |
+
+Item-level κ is low where almost every trial gets the same label (items 2, 6, 7): with so little variation, κ
+penalises even a few disagreements, although raw agreement is 72–78%.
+</details>
+
+- Agreement between the two raters on the total score is **good** (ICC 0.76, Koo & Li 2016).
+- On average, about **72%** of the treatment description is complete.
+- **Modifications** is the weakest item: 34 of 40 trials (rater 1) never say whether the treatment was changed
+  during the study. "Who provided" (56%) and "How well: actual" (64%) are also often incomplete.
+- The raters mostly disagree only between "complete" and "partial". The 139 disagreements go to consensus.
+- T167 was rated by only one rater and is left out.
+
+Output files: `results/tidier_summary.csv`, `results/tidier_item_metrics.csv`, `results/tidier_trial_scores.csv`,
+`results/tidier_labels_long.csv`.
 
 ## Conclusion
 
@@ -165,7 +205,8 @@ Seeds: split 2026 · bootstrap 2026 · AI temperature 0. Versions: Python 3.12, 
 | `src/baselines.py` | B0 most common per item, B1 keyword strict, B2 keyword + most common, B3 constant median |
 | `src/llm_baseline.py` | zero-shot LLM: title + abstract → 11 items + quotes (JSON) |
 | `src/evaluate.py` | MAE, bias, exact, ±1, item accuracy/F1/κ, 5,000 trial-level bootstrap 95% CI |
-| `results/` | all prediction and result tables, two error analysis files |
+| `src/tidier_analysis.py` | TIDieR inter-rater reliability (ICC, weighted κ, agreement) and completeness per item / trial |
+| `results/` | all PEDro prediction and result tables, two error analysis files, TIDieR results (`tidier_*.csv`) |
 | `data/` | split file and the test-split hash |
 | `annotation/` | TIDieR form and the merged ratings of both raters |
 | `slides/` | mid-project and final presentations (+ build scripts) |

@@ -1,0 +1,481 @@
+trial_id,batch,item_no,item,rater1_label,rater2_label,rater1_points,rater2_points,agree
+T008,batch2,1,Brief name,Complete,Complete,2,2,1
+T008,batch2,2,Why,Complete,Complete,2,2,1
+T008,batch2,3,What: materials,Partial,Partial,1,1,1
+T008,batch2,4,What: procedures,Partial,Partial,1,1,1
+T008,batch2,5,Who provided,Partial,Partial,1,1,1
+T008,batch2,6,How,Complete,Partial,2,1,0
+T008,batch2,7,Where,Partial,Complete,1,2,0
+T008,batch2,8,When and how much,Partial,Partial,1,1,1
+T008,batch2,9,Tailoring,Partial,Partial,1,1,1
+T008,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T008,batch2,11,How well: planned,Partial,Partial,1,1,1
+T008,batch2,12,How well: actual,Partial,Partial,1,1,1
+T015,batch2,1,Brief name,Complete,Complete,2,2,1
+T015,batch2,2,Why,Complete,Complete,2,2,1
+T015,batch2,3,What: materials,Partial,Partial,1,1,1
+T015,batch2,4,What: procedures,Partial,Partial,1,1,1
+T015,batch2,5,Who provided,Partial,Partial,1,1,1
+T015,batch2,6,How,Complete,Complete,2,2,1
+T015,batch2,7,Where,Complete,Partial,2,1,0
+T015,batch2,8,When and how much,Complete,Complete,2,2,1
+T015,batch2,9,Tailoring,Partial,Complete,1,2,0
+T015,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T015,batch2,11,How well: planned,Complete,Complete,2,2,1
+T015,batch2,12,How well: actual,Partial,Unclear,1,1,0
+T022,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T022,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T022,batch1_calibration,3,What: materials,Complete,Complete,2,2,1
+T022,batch1_calibration,4,What: procedures,Partial,Complete,1,2,0
+T022,batch1_calibration,5,Who provided,Partial,Partial,1,1,1
+T022,batch1_calibration,6,How,Complete,Complete,2,2,1
+T022,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T022,batch1_calibration,8,When and how much,Partial,Partial,1,1,1
+T022,batch1_calibration,9,Tailoring,Complete,Partial,2,1,0
+T022,batch1_calibration,10,Modifications,Not reported,Unclear,0,1,0
+T022,batch1_calibration,11,How well: planned,Complete,Complete,2,2,1
+T022,batch1_calibration,12,How well: actual,Complete,Complete,2,2,1
+T028,batch2,1,Brief name,Complete,Complete,2,2,1
+T028,batch2,2,Why,Complete,Complete,2,2,1
+T028,batch2,3,What: materials,Complete,Complete,2,2,1
+T028,batch2,4,What: procedures,Partial,Complete,1,2,0
+T028,batch2,5,Who provided,Partial,Partial,1,1,1
+T028,batch2,6,How,Complete,Complete,2,2,1
+T028,batch2,7,Where,Complete,Complete,2,2,1
+T028,batch2,8,When and how much,Complete,Partial,2,1,0
+T028,batch2,9,Tailoring,Complete,Complete,2,2,1
+T028,batch2,10,Modifications,Complete,Partial,2,1,0
+T028,batch2,11,How well: planned,Complete,Complete,2,2,1
+T028,batch2,12,How well: actual,Complete,Complete,2,2,1
+T031,batch2,1,Brief name,Complete,Complete,2,2,1
+T031,batch2,2,Why,Complete,Complete,2,2,1
+T031,batch2,3,What: materials,Complete,Partial,2,1,0
+T031,batch2,4,What: procedures,Partial,Complete,1,2,0
+T031,batch2,5,Who provided,Complete,Complete,2,2,1
+T031,batch2,6,How,Complete,Partial,2,1,0
+T031,batch2,7,Where,Complete,Complete,2,2,1
+T031,batch2,8,When and how much,Partial,Partial,1,1,1
+T031,batch2,9,Tailoring,Partial,Partial,1,1,1
+T031,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T031,batch2,11,How well: planned,Complete,Complete,2,2,1
+T031,batch2,12,How well: actual,Complete,Partial,2,1,0
+T033,batch2,1,Brief name,Complete,Complete,2,2,1
+T033,batch2,2,Why,Complete,Complete,2,2,1
+T033,batch2,3,What: materials,Partial,Partial,1,1,1
+T033,batch2,4,What: procedures,Partial,Partial,1,1,1
+T033,batch2,5,Who provided,Partial,Unclear,1,1,0
+T033,batch2,6,How,Complete,Partial,2,1,0
+T033,batch2,7,Where,Complete,Partial,2,1,0
+T033,batch2,8,When and how much,Partial,Complete,1,2,0
+T033,batch2,9,Tailoring,Partial,Partial,1,1,1
+T033,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T033,batch2,11,How well: planned,Complete,Complete,2,2,1
+T033,batch2,12,How well: actual,Complete,Complete,2,2,1
+T036,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T036,batch1_calibration,2,Why,Complete,Partial,2,1,0
+T036,batch1_calibration,3,What: materials,Complete,Complete,2,2,1
+T036,batch1_calibration,4,What: procedures,Complete,Complete,2,2,1
+T036,batch1_calibration,5,Who provided,Partial,Partial,1,1,1
+T036,batch1_calibration,6,How,Complete,Complete,2,2,1
+T036,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T036,batch1_calibration,8,When and how much,Complete,Complete,2,2,1
+T036,batch1_calibration,9,Tailoring,Complete,Complete,2,2,1
+T036,batch1_calibration,10,Modifications,Not reported,Not reported,0,0,1
+T036,batch1_calibration,11,How well: planned,Complete,Not reported,2,0,0
+T036,batch1_calibration,12,How well: actual,Partial,Partial,1,1,1
+T042,batch2,1,Brief name,Complete,Complete,2,2,1
+T042,batch2,2,Why,Complete,Complete,2,2,1
+T042,batch2,3,What: materials,Complete,Complete,2,2,1
+T042,batch2,4,What: procedures,Complete,Complete,2,2,1
+T042,batch2,5,Who provided,Partial,Unclear,1,1,0
+T042,batch2,6,How,Complete,Partial,2,1,0
+T042,batch2,7,Where,Complete,Partial,2,1,0
+T042,batch2,8,When and how much,Partial,Unclear,1,1,0
+T042,batch2,9,Tailoring,Not reported,Not reported,0,0,1
+T042,batch2,10,Modifications,Not reported,Unclear,0,1,0
+T042,batch2,11,How well: planned,Partial,Not reported,1,0,0
+T042,batch2,12,How well: actual,Not reported,Not reported,0,0,1
+T043,batch2,1,Brief name,Complete,Complete,2,2,1
+T043,batch2,2,Why,Complete,Complete,2,2,1
+T043,batch2,3,What: materials,Partial,Partial,1,1,1
+T043,batch2,4,What: procedures,Partial,Partial,1,1,1
+T043,batch2,5,Who provided,Complete,Partial,2,1,0
+T043,batch2,6,How,Complete,Complete,2,2,1
+T043,batch2,7,Where,Complete,Partial,2,1,0
+T043,batch2,8,When and how much,Partial,Partial,1,1,1
+T043,batch2,9,Tailoring,Partial,Partial,1,1,1
+T043,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T043,batch2,11,How well: planned,Not reported,Not reported,0,0,1
+T043,batch2,12,How well: actual,Not reported,Unclear,0,1,0
+T044,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T044,batch1_calibration,2,Why,Complete,Partial,2,1,0
+T044,batch1_calibration,3,What: materials,Partial,Complete,1,2,0
+T044,batch1_calibration,4,What: procedures,Partial,Complete,1,2,0
+T044,batch1_calibration,5,Who provided,Partial,Complete,1,2,0
+T044,batch1_calibration,6,How,Complete,Complete,2,2,1
+T044,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T044,batch1_calibration,8,When and how much,Complete,Partial,2,1,0
+T044,batch1_calibration,9,Tailoring,Complete,Complete,2,2,1
+T044,batch1_calibration,10,Modifications,Not reported,Not reported,0,0,1
+T044,batch1_calibration,11,How well: planned,Partial,Unclear,1,1,0
+T044,batch1_calibration,12,How well: actual,Not reported,Not reported,0,0,1
+T045,batch2,1,Brief name,Complete,Complete,2,2,1
+T045,batch2,2,Why,Complete,Complete,2,2,1
+T045,batch2,3,What: materials,Partial,Complete,1,2,0
+T045,batch2,4,What: procedures,Complete,Partial,2,1,0
+T045,batch2,5,Who provided,Partial,Partial,1,1,1
+T045,batch2,6,How,Complete,Complete,2,2,1
+T045,batch2,7,Where,Complete,Complete,2,2,1
+T045,batch2,8,When and how much,Complete,Complete,2,2,1
+T045,batch2,9,Tailoring,Partial,Partial,1,1,1
+T045,batch2,10,Modifications,Not reported,Unclear,0,1,0
+T045,batch2,11,How well: planned,Complete,Partial,2,1,0
+T045,batch2,12,How well: actual,Complete,Complete,2,2,1
+T047,batch2,1,Brief name,Complete,Complete,2,2,1
+T047,batch2,2,Why,Complete,Complete,2,2,1
+T047,batch2,3,What: materials,Complete,Partial,2,1,0
+T047,batch2,4,What: procedures,Complete,Partial,2,1,0
+T047,batch2,5,Who provided,Partial,Complete,1,2,0
+T047,batch2,6,How,Complete,Complete,2,2,1
+T047,batch2,7,Where,Complete,Partial,2,1,0
+T047,batch2,8,When and how much,Partial,Complete,1,2,0
+T047,batch2,9,Tailoring,Complete,Complete,2,2,1
+T047,batch2,10,Modifications,Not reported,Unclear,0,1,0
+T047,batch2,11,How well: planned,Partial,Not reported,1,0,0
+T047,batch2,12,How well: actual,Not reported,Not reported,0,0,1
+T049,batch2,1,Brief name,Complete,Complete,2,2,1
+T049,batch2,2,Why,Complete,Complete,2,2,1
+T049,batch2,3,What: materials,Partial,Complete,1,2,0
+T049,batch2,4,What: procedures,Partial,Partial,1,1,1
+T049,batch2,5,Who provided,Complete,Partial,2,1,0
+T049,batch2,6,How,Complete,Partial,2,1,0
+T049,batch2,7,Where,Complete,Partial,2,1,0
+T049,batch2,8,When and how much,Partial,Partial,1,1,1
+T049,batch2,9,Tailoring,Partial,Complete,1,2,0
+T049,batch2,10,Modifications,Complete,Complete,2,2,1
+T049,batch2,11,How well: planned,Complete,Partial,2,1,0
+T049,batch2,12,How well: actual,Complete,Complete,2,2,1
+T051,batch2,1,Brief name,Complete,Complete,2,2,1
+T051,batch2,2,Why,Complete,Complete,2,2,1
+T051,batch2,3,What: materials,Partial,Partial,1,1,1
+T051,batch2,4,What: procedures,Partial,Complete,1,2,0
+T051,batch2,5,Who provided,Partial,Partial,1,1,1
+T051,batch2,6,How,Complete,Complete,2,2,1
+T051,batch2,7,Where,Complete,Complete,2,2,1
+T051,batch2,8,When and how much,Complete,Partial,2,1,0
+T051,batch2,9,Tailoring,Complete,Complete,2,2,1
+T051,batch2,10,Modifications,Complete,Complete,2,2,1
+T051,batch2,11,How well: planned,Complete,Complete,2,2,1
+T051,batch2,12,How well: actual,Complete,Partial,2,1,0
+T068,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T068,batch1_calibration,2,Why,Complete,Partial,2,1,0
+T068,batch1_calibration,3,What: materials,Partial,Complete,1,2,0
+T068,batch1_calibration,4,What: procedures,Partial,Complete,1,2,0
+T068,batch1_calibration,5,Who provided,Partial,Complete,1,2,0
+T068,batch1_calibration,6,How,Complete,Complete,2,2,1
+T068,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T068,batch1_calibration,8,When and how much,Partial,Partial,1,1,1
+T068,batch1_calibration,9,Tailoring,Partial,Partial,1,1,1
+T068,batch1_calibration,10,Modifications,Not reported,Not reported,0,0,1
+T068,batch1_calibration,11,How well: planned,Complete,Unclear,2,1,0
+T068,batch1_calibration,12,How well: actual,Complete,Complete,2,2,1
+T083,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T083,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T083,batch1_calibration,3,What: materials,Partial,Partial,1,1,1
+T083,batch1_calibration,4,What: procedures,Partial,Complete,1,2,0
+T083,batch1_calibration,5,Who provided,Partial,Partial,1,1,1
+T083,batch1_calibration,6,How,Complete,Complete,2,2,1
+T083,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T083,batch1_calibration,8,When and how much,Partial,Partial,1,1,1
+T083,batch1_calibration,9,Tailoring,Partial,Unclear,1,1,0
+T083,batch1_calibration,10,Modifications,Not reported,Not reported,0,0,1
+T083,batch1_calibration,11,How well: planned,Complete,Partial,2,1,0
+T083,batch1_calibration,12,How well: actual,Partial,Partial,1,1,1
+T114,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T114,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T114,batch1_calibration,3,What: materials,Partial,Partial,1,1,1
+T114,batch1_calibration,4,What: procedures,Partial,Partial,1,1,1
+T114,batch1_calibration,5,Who provided,Partial,Complete,1,2,0
+T114,batch1_calibration,6,How,Complete,Complete,2,2,1
+T114,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T114,batch1_calibration,8,When and how much,Partial,Complete,1,2,0
+T114,batch1_calibration,9,Tailoring,Partial,Partial,1,1,1
+T114,batch1_calibration,10,Modifications,Partial,Partial,1,1,1
+T114,batch1_calibration,11,How well: planned,Complete,Complete,2,2,1
+T114,batch1_calibration,12,How well: actual,Partial,Partial,1,1,1
+T122,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T122,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T122,batch1_calibration,3,What: materials,Partial,Partial,1,1,1
+T122,batch1_calibration,4,What: procedures,Partial,Partial,1,1,1
+T122,batch1_calibration,5,Who provided,Partial,Partial,1,1,1
+T122,batch1_calibration,6,How,Complete,Partial,2,1,0
+T122,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T122,batch1_calibration,8,When and how much,Partial,Partial,1,1,1
+T122,batch1_calibration,9,Tailoring,Not reported,Partial,0,1,0
+T122,batch1_calibration,10,Modifications,Not reported,Not reported,0,0,1
+T122,batch1_calibration,11,How well: planned,Complete,Complete,2,2,1
+T122,batch1_calibration,12,How well: actual,Partial,Not reported,1,0,0
+T137,batch2,1,Brief name,Complete,Complete,2,2,1
+T137,batch2,2,Why,Complete,Complete,2,2,1
+T137,batch2,3,What: materials,Partial,Complete,1,2,0
+T137,batch2,4,What: procedures,Partial,Partial,1,1,1
+T137,batch2,5,Who provided,Partial,Not reported,1,0,0
+T137,batch2,6,How,Complete,Complete,2,2,1
+T137,batch2,7,Where,Complete,Complete,2,2,1
+T137,batch2,8,When and how much,Partial,Partial,1,1,1
+T137,batch2,9,Tailoring,Partial,Partial,1,1,1
+T137,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T137,batch2,11,How well: planned,Complete,Complete,2,2,1
+T137,batch2,12,How well: actual,Complete,Complete,2,2,1
+T159,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T159,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T159,batch1_calibration,3,What: materials,Partial,Partial,1,1,1
+T159,batch1_calibration,4,What: procedures,Partial,Complete,1,2,0
+T159,batch1_calibration,5,Who provided,Partial,Partial,1,1,1
+T159,batch1_calibration,6,How,Complete,Complete,2,2,1
+T159,batch1_calibration,7,Where,Complete,Partial,2,1,0
+T159,batch1_calibration,8,When and how much,Partial,Complete,1,2,0
+T159,batch1_calibration,9,Tailoring,Complete,Partial,2,1,0
+T159,batch1_calibration,10,Modifications,Not reported,Not reported,0,0,1
+T159,batch1_calibration,11,How well: planned,Complete,Complete,2,2,1
+T159,batch1_calibration,12,How well: actual,Complete,Complete,2,2,1
+T178,batch2,1,Brief name,Complete,Complete,2,2,1
+T178,batch2,2,Why,Complete,Complete,2,2,1
+T178,batch2,3,What: materials,Partial,Partial,1,1,1
+T178,batch2,4,What: procedures,Partial,Partial,1,1,1
+T178,batch2,5,Who provided,Partial,Partial,1,1,1
+T178,batch2,6,How,Complete,Unclear,2,1,0
+T178,batch2,7,Where,Complete,Complete,2,2,1
+T178,batch2,8,When and how much,Partial,Complete,1,2,0
+T178,batch2,9,Tailoring,Complete,Complete,2,2,1
+T178,batch2,10,Modifications,Not reported,Unclear,0,1,0
+T178,batch2,11,How well: planned,Partial,Partial,1,1,1
+T178,batch2,12,How well: actual,Complete,Partial,2,1,0
+T187,batch2,1,Brief name,Complete,Complete,2,2,1
+T187,batch2,2,Why,Complete,Complete,2,2,1
+T187,batch2,3,What: materials,Partial,Partial,1,1,1
+T187,batch2,4,What: procedures,Partial,Partial,1,1,1
+T187,batch2,5,Who provided,Partial,Complete,1,2,0
+T187,batch2,6,How,Complete,Complete,2,2,1
+T187,batch2,7,Where,Complete,Partial,2,1,0
+T187,batch2,8,When and how much,Partial,Complete,1,2,0
+T187,batch2,9,Tailoring,Complete,Complete,2,2,1
+T187,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T187,batch2,11,How well: planned,Complete,Complete,2,2,1
+T187,batch2,12,How well: actual,Complete,Complete,2,2,1
+T202,batch2,1,Brief name,Complete,Complete,2,2,1
+T202,batch2,2,Why,Complete,Complete,2,2,1
+T202,batch2,3,What: materials,Partial,Complete,1,2,0
+T202,batch2,4,What: procedures,Complete,Partial,2,1,0
+T202,batch2,5,Who provided,Partial,Partial,1,1,1
+T202,batch2,6,How,Complete,Partial,2,1,0
+T202,batch2,7,Where,Complete,Complete,2,2,1
+T202,batch2,8,When and how much,Partial,Partial,1,1,1
+T202,batch2,9,Tailoring,Complete,Complete,2,2,1
+T202,batch2,10,Modifications,Not reported,Unclear,0,1,0
+T202,batch2,11,How well: planned,Complete,Complete,2,2,1
+T202,batch2,12,How well: actual,Not reported,Partial,0,1,0
+T214,batch2,1,Brief name,Complete,Complete,2,2,1
+T214,batch2,2,Why,Complete,Complete,2,2,1
+T214,batch2,3,What: materials,Complete,Partial,2,1,0
+T214,batch2,4,What: procedures,Partial,Partial,1,1,1
+T214,batch2,5,Who provided,Partial,Complete,1,2,0
+T214,batch2,6,How,Complete,Complete,2,2,1
+T214,batch2,7,Where,Complete,Partial,2,1,0
+T214,batch2,8,When and how much,Complete,Complete,2,2,1
+T214,batch2,9,Tailoring,Complete,Complete,2,2,1
+T214,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T214,batch2,11,How well: planned,Complete,Complete,2,2,1
+T214,batch2,12,How well: actual,Partial,Complete,1,2,0
+T220,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T220,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T220,batch1_calibration,3,What: materials,Partial,Partial,1,1,1
+T220,batch1_calibration,4,What: procedures,Partial,Partial,1,1,1
+T220,batch1_calibration,5,Who provided,Partial,Complete,1,2,0
+T220,batch1_calibration,6,How,Complete,Complete,2,2,1
+T220,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T220,batch1_calibration,8,When and how much,Partial,Complete,1,2,0
+T220,batch1_calibration,9,Tailoring,Complete,Complete,2,2,1
+T220,batch1_calibration,10,Modifications,Not reported,Unclear,0,1,0
+T220,batch1_calibration,11,How well: planned,Complete,Complete,2,2,1
+T220,batch1_calibration,12,How well: actual,Partial,Partial,1,1,1
+T250,batch2,1,Brief name,Complete,Complete,2,2,1
+T250,batch2,2,Why,Complete,Partial,2,1,0
+T250,batch2,3,What: materials,Partial,Partial,1,1,1
+T250,batch2,4,What: procedures,Partial,Partial,1,1,1
+T250,batch2,5,Who provided,Not reported,Not reported,0,0,1
+T250,batch2,6,How,Complete,Complete,2,2,1
+T250,batch2,7,Where,Complete,Complete,2,2,1
+T250,batch2,8,When and how much,Partial,Partial,1,1,1
+T250,batch2,9,Tailoring,Complete,Complete,2,2,1
+T250,batch2,10,Modifications,Not reported,Not reported,0,0,1
+T250,batch2,11,How well: planned,Complete,Complete,2,2,1
+T250,batch2,12,How well: actual,Not reported,Not reported,0,0,1
+T257,batch1_calibration,1,Brief name,Complete,Complete,2,2,1
+T257,batch1_calibration,2,Why,Complete,Complete,2,2,1
+T257,batch1_calibration,3,What: materials,Partial,Partial,1,1,1
+T257,batch1_calibration,4,What: procedures,Complete,Complete,2,2,1
+T257,batch1_calibration,5,Who provided,Partial,Partial,1,1,1
+T257,batch1_calibration,6,How,Complete,Complete,2,2,1
+T257,batch1_calibration,7,Where,Complete,Complete,2,2,1
+T257,batch1_calibration,8,When and how much,Complete,Partial,2,1,0
+T257,batch1_calibration,9,Tailoring,Complete,Complete,2,2,1
+T257,batch1_calibration,10,Modifications,Not reported,Unclear,0,1,0
+T257,batch1_calibration,11,How well: planned,Complete,Complete,2,2,1
+T257,batch1_calibration,12,How well: actual,Complete,Complete,2,2,1
+T050,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T050,batch3_new,2,Why,Complete,Complete,2,2,1
+T050,batch3_new,3,What: materials,Complete,Complete,2,2,1
+T050,batch3_new,4,What: procedures,Complete,Partial,2,1,0
+T050,batch3_new,5,Who provided,Not reported,Not reported,0,0,1
+T050,batch3_new,6,How,Complete,Partial,2,1,0
+T050,batch3_new,7,Where,Complete,Partial,2,1,0
+T050,batch3_new,8,When and how much,Partial,Complete,1,2,0
+T050,batch3_new,9,Tailoring,Not reported,Not reported,0,0,1
+T050,batch3_new,10,Modifications,Not reported,Unclear,0,1,0
+T050,batch3_new,11,How well: planned,Partial,Partial,1,1,1
+T050,batch3_new,12,How well: actual,Not reported,Not reported,0,0,1
+T056,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T056,batch3_new,2,Why,Complete,Complete,2,2,1
+T056,batch3_new,3,What: materials,Partial,Partial,1,1,1
+T056,batch3_new,4,What: procedures,Partial,Complete,1,2,0
+T056,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T056,batch3_new,6,How,Complete,Complete,2,2,1
+T056,batch3_new,7,Where,Complete,Complete,2,2,1
+T056,batch3_new,8,When and how much,Partial,Complete,1,2,0
+T056,batch3_new,9,Tailoring,Partial,Partial,1,1,1
+T056,batch3_new,10,Modifications,Not reported,Not reported,0,0,1
+T056,batch3_new,11,How well: planned,Partial,Partial,1,1,1
+T056,batch3_new,12,How well: actual,Complete,Complete,2,2,1
+T073,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T073,batch3_new,2,Why,Complete,Complete,2,2,1
+T073,batch3_new,3,What: materials,Partial,Partial,1,1,1
+T073,batch3_new,4,What: procedures,Partial,Complete,1,2,0
+T073,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T073,batch3_new,6,How,Complete,Complete,2,2,1
+T073,batch3_new,7,Where,Complete,Complete,2,2,1
+T073,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T073,batch3_new,9,Tailoring,Complete,Complete,2,2,1
+T073,batch3_new,10,Modifications,Not reported,Unclear,0,1,0
+T073,batch3_new,11,How well: planned,Complete,Complete,2,2,1
+T073,batch3_new,12,How well: actual,Complete,Complete,2,2,1
+T087,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T087,batch3_new,2,Why,Complete,Complete,2,2,1
+T087,batch3_new,3,What: materials,Partial,Partial,1,1,1
+T087,batch3_new,4,What: procedures,Partial,Partial,1,1,1
+T087,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T087,batch3_new,6,How,Complete,Complete,2,2,1
+T087,batch3_new,7,Where,Complete,Complete,2,2,1
+T087,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T087,batch3_new,9,Tailoring,Partial,Partial,1,1,1
+T087,batch3_new,10,Modifications,Not reported,Not reported,0,0,1
+T087,batch3_new,11,How well: planned,Complete,Complete,2,2,1
+T087,batch3_new,12,How well: actual,Complete,Partial,2,1,0
+T091,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T091,batch3_new,2,Why,Complete,Partial,2,1,0
+T091,batch3_new,3,What: materials,Partial,Partial,1,1,1
+T091,batch3_new,4,What: procedures,Partial,Partial,1,1,1
+T091,batch3_new,5,Who provided,Complete,Partial,2,1,0
+T091,batch3_new,6,How,Complete,Complete,2,2,1
+T091,batch3_new,7,Where,Complete,Complete,2,2,1
+T091,batch3_new,8,When and how much,Partial,Partial,1,1,1
+T091,batch3_new,9,Tailoring,Complete,Partial,2,1,0
+T091,batch3_new,10,Modifications,Not reported,Unclear,0,1,0
+T091,batch3_new,11,How well: planned,Complete,Complete,2,2,1
+T091,batch3_new,12,How well: actual,Partial,Partial,1,1,1
+T100,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T100,batch3_new,2,Why,Complete,Complete,2,2,1
+T100,batch3_new,3,What: materials,Partial,Partial,1,1,1
+T100,batch3_new,4,What: procedures,Partial,Partial,1,1,1
+T100,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T100,batch3_new,6,How,Complete,Complete,2,2,1
+T100,batch3_new,7,Where,Partial,Partial,1,1,1
+T100,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T100,batch3_new,9,Tailoring,Complete,Partial,2,1,0
+T100,batch3_new,10,Modifications,Complete,Complete,2,2,1
+T100,batch3_new,11,How well: planned,Not reported,Partial,0,1,0
+T100,batch3_new,12,How well: actual,Partial,Complete,1,2,0
+T139,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T139,batch3_new,2,Why,Complete,Complete,2,2,1
+T139,batch3_new,3,What: materials,Complete,Complete,2,2,1
+T139,batch3_new,4,What: procedures,Partial,Partial,1,1,1
+T139,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T139,batch3_new,6,How,Complete,Partial,2,1,0
+T139,batch3_new,7,Where,Complete,Complete,2,2,1
+T139,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T139,batch3_new,9,Tailoring,Partial,Partial,1,1,1
+T139,batch3_new,10,Modifications,Complete,Complete,2,2,1
+T139,batch3_new,11,How well: planned,Complete,Complete,2,2,1
+T139,batch3_new,12,How well: actual,Partial,Partial,1,1,1
+T146,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T146,batch3_new,2,Why,Complete,Partial,2,1,0
+T146,batch3_new,3,What: materials,Partial,Complete,1,2,0
+T146,batch3_new,4,What: procedures,Partial,Complete,1,2,0
+T146,batch3_new,5,Who provided,Partial,Complete,1,2,0
+T146,batch3_new,6,How,Complete,Complete,2,2,1
+T146,batch3_new,7,Where,Complete,Complete,2,2,1
+T146,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T146,batch3_new,9,Tailoring,Partial,Partial,1,1,1
+T146,batch3_new,10,Modifications,Not reported,Not reported,0,0,1
+T146,batch3_new,11,How well: planned,Complete,Partial,2,1,0
+T146,batch3_new,12,How well: actual,Partial,Partial,1,1,1
+T149,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T149,batch3_new,2,Why,Complete,Complete,2,2,1
+T149,batch3_new,3,What: materials,Partial,Complete,1,2,0
+T149,batch3_new,4,What: procedures,Partial,Complete,1,2,0
+T149,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T149,batch3_new,6,How,Complete,Partial,2,1,0
+T149,batch3_new,7,Where,Complete,Complete,2,2,1
+T149,batch3_new,8,When and how much,Partial,Partial,1,1,1
+T149,batch3_new,9,Tailoring,Partial,Partial,1,1,1
+T149,batch3_new,10,Modifications,Not reported,Unclear,0,1,0
+T149,batch3_new,11,How well: planned,Not reported,Partial,0,1,0
+T149,batch3_new,12,How well: actual,Partial,Partial,1,1,1
+T168,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T168,batch3_new,2,Why,Complete,Partial,2,1,0
+T168,batch3_new,3,What: materials,Partial,Complete,1,2,0
+T168,batch3_new,4,What: procedures,Complete,Complete,2,2,1
+T168,batch3_new,5,Who provided,Complete,Complete,2,2,1
+T168,batch3_new,6,How,Complete,Complete,2,2,1
+T168,batch3_new,7,Where,Complete,Complete,2,2,1
+T168,batch3_new,8,When and how much,Partial,Partial,1,1,1
+T168,batch3_new,9,Tailoring,Partial,Complete,1,2,0
+T168,batch3_new,10,Modifications,Not reported,Not reported,0,0,1
+T168,batch3_new,11,How well: planned,Complete,Partial,2,1,0
+T168,batch3_new,12,How well: actual,Complete,Complete,2,2,1
+T190,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T190,batch3_new,2,Why,Complete,Partial,2,1,0
+T190,batch3_new,3,What: materials,Complete,Not reported,2,0,0
+T190,batch3_new,4,What: procedures,Partial,Partial,1,1,1
+T190,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T190,batch3_new,6,How,Complete,Complete,2,2,1
+T190,batch3_new,7,Where,Complete,Complete,2,2,1
+T190,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T190,batch3_new,9,Tailoring,Partial,Complete,1,2,0
+T190,batch3_new,10,Modifications,Not reported,Not reported,0,0,1
+T190,batch3_new,11,How well: planned,Partial,Not reported,1,0,0
+T190,batch3_new,12,How well: actual,Partial,Partial,1,1,1
+T212,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T212,batch3_new,2,Why,Complete,Partial,2,1,0
+T212,batch3_new,3,What: materials,Partial,Partial,1,1,1
+T212,batch3_new,4,What: procedures,Partial,Partial,1,1,1
+T212,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T212,batch3_new,6,How,Complete,Complete,2,2,1
+T212,batch3_new,7,Where,Complete,Complete,2,2,1
+T212,batch3_new,8,When and how much,Partial,Partial,1,1,1
+T212,batch3_new,9,Tailoring,Partial,Complete,1,2,0
+T212,batch3_new,10,Modifications,Not reported,Unclear,0,1,0
+T212,batch3_new,11,How well: planned,Complete,Complete,2,2,1
+T212,batch3_new,12,How well: actual,Complete,Complete,2,2,1
+T256,batch3_new,1,Brief name,Complete,Complete,2,2,1
+T256,batch3_new,2,Why,Complete,Complete,2,2,1
+T256,batch3_new,3,What: materials,Complete,Partial,2,1,0
+T256,batch3_new,4,What: procedures,Complete,Complete,2,2,1
+T256,batch3_new,5,Who provided,Partial,Partial,1,1,1
+T256,batch3_new,6,How,Complete,Complete,2,2,1
+T256,batch3_new,7,Where,Complete,Complete,2,2,1
+T256,batch3_new,8,When and how much,Complete,Complete,2,2,1
+T256,batch3_new,9,Tailoring,Not applicable,Unclear,,1,0
+T256,batch3_new,10,Modifications,Not reported,Not reported,0,0,1
+T256,batch3_new,11,How well: planned,Complete,Complete,2,2,1
+T256,batch3_new,12,How well: actual,Complete,Partial,2,1,0
