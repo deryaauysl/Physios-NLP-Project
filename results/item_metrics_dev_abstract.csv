@@ -32,3 +32,14 @@ B2_keyword_prior,item8,17,0.824,0.824,0.903,0.0
 B2_keyword_prior,item9,17,0.706,0.706,0.828,0.0
 B2_keyword_prior,item10,17,1.0,1.0,1.0,nan
 B2_keyword_prior,item11,17,0.941,0.941,0.97,0.0
+LLM_gemini-3.8-flash,item1,16,0.938,0.312,0.421,0.043
+LLM_gemini-3.8-flash,item2,16,1.0,1.0,1.0,nan
+LLM_gemini-3.8-flash,item3,16,0.625,0.312,0.0,-0.128
+LLM_gemini-3.8-flash,item4,16,1.0,0.0,0.0,0.0
+LLM_gemini-3.8-flash,item5,16,0.0,1.0,nan,nan
+LLM_gemini-3.8-flash,item6,16,0.0,1.0,nan,nan
+LLM_gemini-3.8-flash,item7,16,0.75,0.375,0.286,0.091
+LLM_gemini-3.8-flash,item8,16,0.875,0.438,0.526,0.122
+LLM_gemini-3.8-flash,item9,16,0.75,0.375,0.286,0.091
+LLM_gemini-3.8-flash,item10,16,1.0,0.812,0.897,0.0
+LLM_gemini-3.8-flash,item11,16,0.938,0.438,0.571,0.077

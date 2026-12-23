@@ -1,0 +1,157 @@
+trial_id,item,pedro,llm,type,code,category
+T008,item3,1,0,FN,B,Criterion not reported in the abstract
+T008,item4,1,0,FN,B,Criterion not reported in the abstract
+T008,item7,1,0,FN,C,Ambiguous blinding wording (single-blind / open-label)
+T008,item8,1,0,FN,B,Criterion not reported in the abstract
+T008,item9,1,0,FN,B,Criterion not reported in the abstract
+T008,item11,1,0,FN,B,Criterion not reported in the abstract
+T014,item1,1,0,FN,A,No abstract in the input (title only)
+T014,item2,1,0,FN,A,No abstract in the input (title only)
+T014,item3,1,0,FN,A,No abstract in the input (title only)
+T014,item4,1,0,FN,A,No abstract in the input (title only)
+T014,item7,1,0,FN,A,No abstract in the input (title only)
+T014,item8,1,0,FN,A,No abstract in the input (title only)
+T014,item9,1,0,FN,A,No abstract in the input (title only)
+T014,item10,1,0,FN,A,No abstract in the input (title only)
+T014,item11,1,0,FN,A,No abstract in the input (title only)
+T015,item1,1,0,FN,B,Criterion not reported in the abstract
+T015,item3,1,0,FN,B,Criterion not reported in the abstract
+T015,item4,1,0,FN,B,Criterion not reported in the abstract
+T015,item7,1,0,FN,B,Criterion not reported in the abstract
+T015,item8,1,0,FN,B,Criterion not reported in the abstract
+T015,item9,1,0,FN,B,Criterion not reported in the abstract
+T015,item11,1,0,FN,B,Criterion not reported in the abstract
+T022,item1,1,0,FN,A,No abstract in the input (title only)
+T022,item2,1,0,FN,A,No abstract in the input (title only)
+T022,item3,1,0,FN,A,No abstract in the input (title only)
+T022,item4,1,0,FN,A,No abstract in the input (title only)
+T022,item7,1,0,FN,A,No abstract in the input (title only)
+T022,item8,1,0,FN,A,No abstract in the input (title only)
+T022,item9,1,0,FN,A,No abstract in the input (title only)
+T022,item10,1,0,FN,A,No abstract in the input (title only)
+T022,item11,1,0,FN,A,No abstract in the input (title only)
+T028,item1,1,0,FN,B,Criterion not reported in the abstract
+T028,item3,1,0,FN,B,Criterion not reported in the abstract
+T028,item4,1,0,FN,B,Criterion not reported in the abstract
+T028,item7,1,0,FN,B,Criterion not reported in the abstract
+T028,item8,1,0,FN,B,Criterion not reported in the abstract
+T028,item9,1,0,FN,B,Criterion not reported in the abstract
+T031,item1,1,0,FN,A,No abstract in the input (title only)
+T031,item2,1,0,FN,A,No abstract in the input (title only)
+T031,item3,1,0,FN,A,No abstract in the input (title only)
+T031,item4,1,0,FN,A,No abstract in the input (title only)
+T031,item7,1,0,FN,A,No abstract in the input (title only)
+T031,item8,1,0,FN,A,No abstract in the input (title only)
+T031,item9,1,0,FN,A,No abstract in the input (title only)
+T031,item10,1,0,FN,A,No abstract in the input (title only)
+T031,item11,1,0,FN,A,No abstract in the input (title only)
+T033,item1,1,0,FN,A,No abstract in the input (title only)
+T033,item2,1,0,FN,A,No abstract in the input (title only)
+T033,item3,1,0,FN,A,No abstract in the input (title only)
+T033,item4,1,0,FN,A,No abstract in the input (title only)
+T033,item7,1,0,FN,A,No abstract in the input (title only)
+T033,item8,1,0,FN,A,No abstract in the input (title only)
+T033,item9,1,0,FN,A,No abstract in the input (title only)
+T033,item10,1,0,FN,A,No abstract in the input (title only)
+T033,item11,1,0,FN,A,No abstract in the input (title only)
+T036,item3,1,0,FN,B,Criterion not reported in the abstract
+T036,item4,1,0,FN,B,Criterion not reported in the abstract
+T036,item7,1,0,FN,C,Ambiguous blinding wording (single-blind / open-label)
+T036,item8,1,0,FN,B,Criterion not reported in the abstract
+T036,item9,1,0,FN,B,Criterion not reported in the abstract
+T036,item11,1,0,FN,B,Criterion not reported in the abstract
+T042,item1,1,0,FN,A,No abstract in the input (title only)
+T042,item2,1,0,FN,A,No abstract in the input (title only)
+T042,item3,1,0,FN,A,No abstract in the input (title only)
+T042,item4,1,0,FN,A,No abstract in the input (title only)
+T042,item8,1,0,FN,A,No abstract in the input (title only)
+T042,item9,1,0,FN,A,No abstract in the input (title only)
+T042,item10,1,0,FN,A,No abstract in the input (title only)
+T042,item11,1,0,FN,A,No abstract in the input (title only)
+T043,item1,1,0,FN,A,No abstract in the input (title only)
+T043,item2,1,0,FN,A,No abstract in the input (title only)
+T043,item3,1,0,FN,A,No abstract in the input (title only)
+T043,item4,1,0,FN,A,No abstract in the input (title only)
+T043,item7,1,0,FN,A,No abstract in the input (title only)
+T043,item9,1,0,FN,A,No abstract in the input (title only)
+T043,item10,1,0,FN,A,No abstract in the input (title only)
+T043,item11,1,0,FN,A,No abstract in the input (title only)
+T044,item1,1,0,FN,B,Criterion not reported in the abstract
+T044,item3,1,0,FN,B,Criterion not reported in the abstract
+T044,item4,1,0,FN,B,Criterion not reported in the abstract
+T044,item7,1,0,FN,C,Ambiguous blinding wording (single-blind / open-label)
+T045,item1,1,0,FN,B,Criterion not reported in the abstract
+T045,item3,1,0,FN,B,Criterion not reported in the abstract
+T045,item4,1,0,FN,B,Criterion not reported in the abstract
+T045,item7,1,0,FN,B,Criterion not reported in the abstract
+T047,item1,1,0,FN,B,Criterion not reported in the abstract
+T047,item3,1,0,FN,B,Criterion not reported in the abstract
+T047,item4,1,0,FN,B,Criterion not reported in the abstract
+T047,item7,1,0,FN,B,Criterion not reported in the abstract
+T047,item9,1,0,FN,B,Criterion not reported in the abstract
+T047,item11,1,0,FN,B,Criterion not reported in the abstract
+T049,item1,1,0,FN,D,Evidence present but judged insufficient by the model
+T049,item3,1,0,FN,B,Criterion not reported in the abstract
+T049,item4,1,0,FN,B,Criterion not reported in the abstract
+T049,item9,1,0,FN,D,Evidence present but judged insufficient by the model
+T051,item1,1,0,FN,B,Criterion not reported in the abstract
+T051,item3,0,1,FP,E,Allocation rule nuance (false Yes)
+T051,item4,1,0,FN,B,Criterion not reported in the abstract
+T060,item4,1,0,FN,F,Record error: abstract belongs to another trial
+T060,item7,1,0,FN,F,Record error: abstract belongs to another trial
+T060,item8,1,0,FN,F,Record error: abstract belongs to another trial
+T060,item9,1,0,FN,F,Record error: abstract belongs to another trial
+T060,item10,1,0,FN,F,Record error: abstract belongs to another trial
+T060,item11,1,0,FN,F,Record error: abstract belongs to another trial
+T068,item1,1,0,FN,B,Criterion not reported in the abstract
+T068,item4,1,0,FN,B,Criterion not reported in the abstract
+T068,item8,1,0,FN,B,Criterion not reported in the abstract
+T068,item9,1,0,FN,B,Criterion not reported in the abstract
+T068,item11,1,0,FN,B,Criterion not reported in the abstract
+T083,item4,1,0,FN,B,Criterion not reported in the abstract
+T083,item7,1,0,FN,B,Criterion not reported in the abstract
+T083,item9,1,0,FN,B,Criterion not reported in the abstract
+T098,item1,1,0,FN,A,No abstract in the input (title only)
+T098,item2,1,0,FN,A,No abstract in the input (title only)
+T098,item4,1,0,FN,A,No abstract in the input (title only)
+T098,item8,1,0,FN,A,No abstract in the input (title only)
+T098,item9,1,0,FN,A,No abstract in the input (title only)
+T098,item10,1,0,FN,A,No abstract in the input (title only)
+T098,item11,1,0,FN,A,No abstract in the input (title only)
+T114,item1,1,0,FN,B,Criterion not reported in the abstract
+T114,item3,1,0,FN,B,Criterion not reported in the abstract
+T114,item4,1,0,FN,B,Criterion not reported in the abstract
+T114,item8,1,0,FN,B,Criterion not reported in the abstract
+T114,item11,1,0,FN,B,Criterion not reported in the abstract
+T122,item1,1,0,FN,B,Criterion not reported in the abstract
+T122,item3,1,0,FN,B,Criterion not reported in the abstract
+T122,item4,1,0,FN,B,Criterion not reported in the abstract
+T122,item8,1,0,FN,B,Criterion not reported in the abstract
+T122,item10,1,0,FN,B,Criterion not reported in the abstract
+T137,item1,1,0,FN,A,No abstract in the input (title only)
+T137,item2,1,0,FN,A,No abstract in the input (title only)
+T137,item3,1,0,FN,A,No abstract in the input (title only)
+T137,item7,1,0,FN,A,No abstract in the input (title only)
+T137,item9,1,0,FN,A,No abstract in the input (title only)
+T137,item10,1,0,FN,A,No abstract in the input (title only)
+T137,item11,1,0,FN,A,No abstract in the input (title only)
+T159,item4,1,0,FN,B,Criterion not reported in the abstract
+T159,item7,1,0,FN,B,Criterion not reported in the abstract
+T159,item9,1,0,FN,B,Criterion not reported in the abstract
+T159,item10,1,0,FN,B,Criterion not reported in the abstract
+T159,item11,1,0,FN,B,Criterion not reported in the abstract
+T178,item2,1,0,FN,A,No abstract in the input (title only)
+T178,item3,1,0,FN,A,No abstract in the input (title only)
+T178,item4,1,0,FN,A,No abstract in the input (title only)
+T178,item10,1,0,FN,A,No abstract in the input (title only)
+T178,item11,1,0,FN,A,No abstract in the input (title only)
+T187,item1,1,0,FN,B,Criterion not reported in the abstract
+T187,item4,1,0,FN,B,Criterion not reported in the abstract
+T187,item8,1,0,FN,B,Criterion not reported in the abstract
+T187,item11,1,0,FN,B,Criterion not reported in the abstract
+T202,item1,1,0,FN,A,No abstract in the input (title only)
+T202,item2,1,0,FN,A,No abstract in the input (title only)
+T202,item4,1,0,FN,A,No abstract in the input (title only)
+T202,item7,1,0,FN,A,No abstract in the input (title only)
+T202,item10,1,0,FN,A,No abstract in the input (title only)
+T202,item11,1,0,FN,A,No abstract in the input (title only)

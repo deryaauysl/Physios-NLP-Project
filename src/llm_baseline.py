@@ -65,7 +65,7 @@ def main():
     if raw_path.exists():
         for line in open(raw_path):
             j = json.loads(line)
-            if j["items"]: done[j["trial_id"]] = j
+            if j["items"]: done[j["trial_id"]] = j  # failed trials are retried on the next run
     trials = [r for r in csv.DictReader(open(ROOT / "data/trials.csv", encoding="utf-8")) if r["split"] == a.split]
     with open(raw_path, "a") as f:
         for n, r in enumerate(trials):
