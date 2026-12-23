@@ -169,6 +169,35 @@ penalises even a few disagreements, although raw agreement is 72–78%.
 Output files: `results/tidier_summary.csv`, `results/tidier_item_metrics.csv`, `results/tidier_trial_scores.csv`,
 `results/tidier_labels_long.csv`.
 
+### TIDieR with an AI model (Gemini 3.6 Flash, abstract only)
+
+[`src/llm_tidier.py`](src/llm_tidier.py) asks Gemini to label the 12 TIDieR items (Complete / Partial / Not
+reported, with a quote) for the 40 rated trials. [`src/evaluate_tidier_llm.py`](src/evaluate_tidier_llm.py)
+compares its labels with both raters.
+
+```bash
+export GEMINI_API_KEY=...
+python3 src/llm_tidier.py --model gemini-3.6-flash
+python3 src/evaluate_tidier_llm.py --model gemini-3.6-flash
+```
+
+No full-text PDFs were available, so the model read title + abstract only. 26 of the 40 trials have an abstract in
+the PEDro export. **20 of these 26 were rated**; the other 6 (T159, T168, T187, T190, T250, T256) hit the free-tier
+limit of 20 requests per day. Gemini 3.8 Flash (used for PEDro) had no quota left, so Gemini 3.6 Flash was used.
+
+| Comparison (20 trials, 240 items) | Exact agreement | Weighted κ |
+|---|---|---|
+| Gemini vs rater 1 | 38.8% | 0.22 |
+| Gemini vs rater 2 | 36.2% | 0.18 |
+| Rater 1 vs rater 2 (same trials) | 70.0% | 0.55 |
+
+- Mean completeness: **Gemini 35.8%** vs raters 73.1% / 72.3%.
+- Gemini said "Not reported" for 105 of 240 items; the raters did so for 22 and 17.
+- Same pattern as PEDro: the abstract does not contain the details (who provided, tailoring, adherence), so the
+  model marks them as missing. Low completeness here means "not in the abstract", not "badly reported trial".
+
+Output files: `results/predictions_TIDIER_gemini-3.6-flash.csv`, `results/tidier_llm_vs_raters_gemini-3.6-flash.csv`.
+
 ## Conclusion
 
 - **Answer:** No. From the abstract alone, the AI cannot give PEDro scores. It needs the full paper.
@@ -205,6 +234,8 @@ Seeds: split 2026 · bootstrap 2026 · AI temperature 0. Versions: Python 3.12, 
 | `src/baselines.py` | B0 most common per item, B1 keyword strict, B2 keyword + most common, B3 constant median |
 | `src/llm_baseline.py` | zero-shot LLM: title + abstract → 11 items + quotes (JSON) |
 | `src/evaluate.py` | MAE, bias, exact, ±1, item accuracy/F1/κ, 5,000 trial-level bootstrap 95% CI |
+| `src/llm_tidier.py` | zero-shot LLM: 12 TIDieR labels + quotes per trial (full-text PDF if present, else abstract) |
+| `src/evaluate_tidier_llm.py` | LLM TIDieR labels vs both raters: agreement, weighted κ, completeness |
 | `src/tidier_analysis.py` | TIDieR inter-rater reliability (ICC, weighted κ, agreement) and completeness per item / trial |
 | `results/` | all PEDro prediction and result tables, two error analysis files, TIDieR results (`tidier_*.csv`) |
 | `data/` | split file and the test-split hash |

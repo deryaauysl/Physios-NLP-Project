@@ -1,0 +1,14 @@
+scope,llm_vs_rater1_exact_pct,llm_vs_rater1_wkappa,llm_vs_rater2_exact_pct,llm_vs_rater2_wkappa,rater1_vs_rater2_exact_pct,rater1_vs_rater2_wkappa,llm_not_reported,rater1_not_reported,rater2_not_reported
+all items,38.8,0.219,36.2,0.178,70.0,0.550,105,22,17
+item 1: Brief name,100.0,,100.0,,100.0,,0,0,0
+item 2: Why,35.0,0.000,35.0,-0.030,75.0,0.000,5,0,0
+item 3: What: materials,30.0,0.000,15.0,0.000,65.0,0.300,11,0,0
+item 4: What: procedures,75.0,0.000,50.0,0.000,45.0,-0.170,3,0,0
+item 5: Who provided,25.0,0.038,30.0,0.032,65.0,0.114,14,1,1
+item 6: How,10.0,0.000,30.0,-0.061,70.0,0.000,0,0,0
+item 7: Where,20.0,0.017,35.0,0.079,75.0,-0.087,1,0,0
+item 8: When and how much,65.0,0.364,50.0,0.000,70.0,0.400,1,0,0
+item 9: Tailoring,5.0,-0.068,10.0,0.008,75.0,0.672,18,2,1
+item 10: Modifications,75.0,0.000,45.0,0.000,65.0,0.571,20,15,9
+item 11: How well: planned,5.0,0.003,10.0,0.008,55.0,0.323,19,1,2
+item 12: How well: actual,20.0,-0.031,25.0,0.017,80.0,0.790,13,3,4

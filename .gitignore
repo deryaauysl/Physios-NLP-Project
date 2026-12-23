@@ -6,3 +6,4 @@ results/raw_LLM_*.jsonl
 .DS_Store
 node_modules/
 __pycache__/
+results/raw_TIDIER_*.jsonl
