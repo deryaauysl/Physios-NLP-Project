@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "source": "PEDro_11112026.ris",
+  "n_records": 308,
+  "counts": {
+    "pilot": 20,
+    "dev": 30,
+    "test": 209
+  },
+  "test_ids_sha256": "f0ce8c2d5bb8885b94859e59b34b0ea666edface0e2ff1e428adf8912419dddb",
+  "ris_sha256": "195e6f6674ab0d6acc9bfb988570a690dcb81f2d42d0b9ffef9dab0420514014"
+}

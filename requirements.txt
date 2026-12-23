@@ -1,0 +1,4 @@
+# non-LLM baselines and evaluation use the Python standard library only (Python >= 3.9)
+anthropic>=0.40   # only for src/llm_baseline.py --provider anthropic
+openai>=1.40      # only for src/llm_baseline.py --provider openai
+google-genai>=1.0  # only for src/llm_baseline.py --provider gemini (free tier via Google AI Studio)

@@ -1,0 +1,12 @@
+step,n
+PEDro search export (RIS records),308
+excluded: not yet rated,-48
+excluded: rating not confirmed,0
+excluded: non-English,-1
+"eligible (confirmed, English, rated)",259
+pilot,20
+pilot with abstract,13
+dev,30
+dev with abstract,17
+test,209
+test with abstract,114

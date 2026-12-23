@@ -1,0 +1,41 @@
+trial_id,item,gold,pred,type,abstract,evidence,category,note
+T065,item5,0,1,FP,1,triple-blind,Blinding statement over-credited,"title says ""triple-blinded""; PEDro: subjects not blinded"
+T195,item8,0,1,FP,1,completed the study,Keyword mentioned without required detail/threshold,"""25 of 30 completed"" = 83% < 85% threshold"
+T129,item11,0,1,FP,1,sd,Keyword mentioned without required detail/threshold,"""SD"" refers to age, not outcomes"
+T065,item6,0,1,FP,1,triple-blind,Blinding statement over-credited,
+T260,item7,0,1,FP,1,single blind,Blinding statement over-credited,"""single blind"" in secondary analysis; PEDro: assessors not blinded"
+T255,item1,0,1,FP,1,inclusion criteria,Keyword mentioned without required detail/threshold,"""met the inclusion criteria"" but criteria not listed"
+T016,item5,0,1,FP,1,sham,Blinding statement over-credited,
+T175,item7,0,1,FP,1,evaluator,Blinding statement over-credited,
+T007,item5,0,1,FP,1,double-blind,Blinding statement over-credited,
+T002,item1,0,1,FP,1,eligib,Keyword mentioned without required detail/threshold,
+T252,item8,0,1,FP,1,follow-up rate,Keyword mentioned without required detail/threshold,
+T238,item7,0,1,FP,1,evaluator,Blinding statement over-credited,
+T096,item4,1,0,FN,1,,Not reported in abstract (needs full text),
+T065,item10,1,0,FN,1,,Not reported in abstract (needs full text),
+T011,item8,1,0,FN,1,,Not reported in abstract (needs full text),
+T238,item11,1,0,FN,1,,Evidence present but missed by rules,"""median and IQR"" not in rule list"
+T011,item4,1,0,FN,1,,Not reported in abstract (needs full text),
+T123,item8,1,0,FN,1,,Not reported in abstract (needs full text),
+T065,item11,1,0,FN,1,,Not reported in abstract (needs full text),
+T016,item4,1,0,FN,1,,Not reported in abstract (needs full text),
+T255,item8,1,0,FN,1,,Evidence present but missed by rules,"""17 lost in follow-up"" of 179 (phrase variant + arithmetic)"
+T119,item1,1,0,FN,1,,Not reported in abstract (needs full text),
+T199,item1,1,0,FN,1,,Not reported in abstract (needs full text),
+T076,item9,1,0,FN,1,,Not reported in abstract (needs full text),
+T124,item3,1,0,FN,1,,Not reported in abstract (needs full text),
+T039,item8,1,0,FN,1,,Not reported in abstract (needs full text),
+T129,item4,1,0,FN,1,,Not reported in abstract (needs full text),
+T027,item9,1,0,FN,1,,Not reported in abstract (needs full text),
+T003,item4,1,0,FN,1,,Not reported in abstract (needs full text),
+T103,item1,1,0,FN,1,,Not reported in abstract (needs full text),
+T021,item3,1,0,FN,1,,Not reported in abstract (needs full text),
+T135,item9,1,0,FN,1,,Not reported in abstract (needs full text),
+T184,item8,1,0,FN,1,,Not reported in abstract (needs full text),
+T057,item3,1,0,FN,1,,Not reported in abstract (needs full text),"random assignment stated, concealment not mentioned"
+T023,item7,1,0,FN,1,,Not reported in abstract (needs full text),
+T188,item8,1,0,FN,1,,Not reported in abstract (needs full text),
+T021,item4,1,0,FN,1,,Not reported in abstract (needs full text),
+T104,item9,1,0,FN,1,,Not reported in abstract (needs full text),
+T252,item7,1,0,FN,1,,Not reported in abstract (needs full text),
+T157,item4,1,0,FN,1,,Not reported in abstract (needs full text),

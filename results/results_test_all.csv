@@ -1,0 +1,5 @@
+system,split,subset,n,coverage,MAE,MAE_lo,MAE_hi,bias,bias_lo,bias_hi,exact,exact_lo,exact_hi,within1,within1_lo,within1_hi,mean_item_acc_2_11
+B0_majority,test,all,209,1.0,2.129,1.947,2.321,2.11,1.928,2.306,0.129,0.086,0.177,0.33,0.268,0.397,0.786
+B1_keyword_strict,test,all,209,1.0,4.215,4.005,4.431,-4.206,-4.421,-3.995,0.005,0.0,0.014,0.057,0.029,0.091,0.557
+B2_keyword_prior,test,all,209,1.0,2.148,1.971,2.34,2.129,1.947,2.325,0.12,0.077,0.167,0.325,0.263,0.392,0.784
+B3_constant_median,test,all,209,1.0,1.067,0.947,1.187,0.11,-0.072,0.306,0.287,0.23,0.349,0.708,0.646,0.77,
