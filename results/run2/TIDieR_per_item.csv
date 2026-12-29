@@ -1,0 +1,14 @@
+Item_no,Item,LLM_Tansu_agreement_pct,LLM_Guzin_agreement_pct,Tansu_Guzin_agreement_pct,LLM_higher_than_Tansu_n,LLM_lower_than_Tansu_n,LLM_higher_than_Guzin_n,LLM_lower_than_Guzin_n,LLM_mean_points_0_2,Tansu_mean_points_0_2,Guzin_mean_points_0_2,LLM_minus_raters_mean,Diff_CI_low,Diff_CI_high,Direction
+1,Brief name,100.0,100.0,100.0,0,0,0,0,2.0,2.0,2.0,0.0,0.0,0.0,no clear difference
+2,Why,100.0,77.5,77.5,0,0,9,0,2.0,2.0,1.78,0.11,0.05,0.18,LLM higher
+3,What: materials,50.0,50.0,65.0,12,8,10,10,1.38,1.28,1.35,0.06,-0.15,0.26,no clear difference
+4,What: procedures,65.0,60.0,60.0,12,2,9,7,1.48,1.23,1.43,0.15,0.0,0.3,no clear difference
+5,Who provided,75.0,67.5,70.0,9,1,8,5,1.28,1.08,1.18,0.15,0.01,0.3,LLM higher
+6,How,97.5,70.0,72.5,0,1,11,1,1.98,2.0,1.73,0.11,0.03,0.2,LLM higher
+7,Where,95.0,77.5,72.5,1,1,9,0,1.95,1.95,1.73,0.11,0.04,0.19,LLM higher
+8,When and how much,52.5,65.0,67.5,19,0,14,0,1.85,1.38,1.5,0.41,0.29,0.54,LLM higher
+9,Tailoring,56.41,55.0,74.36,16,1,16,2,1.75,1.36,1.4,0.38,0.23,0.55,LLM higher
+10,Modifications,95.0,60.0,65.0,1,1,2,14,0.25,0.28,0.58,-0.18,-0.31,-0.05,LLM lower
+11,How well: planned,82.5,57.5,70.0,5,2,14,3,1.73,1.65,1.43,0.19,0.05,0.34,LLM higher
+12,How well: actual,70.0,57.5,75.0,10,2,13,4,1.53,1.3,1.25,0.25,0.08,0.44,LLM higher
+all,All items,78.29,66.46,72.44,85,19,115,46,1.6,1.46,1.44,,,,no clear difference: 3 items; LLM higher: 8 items; LLM lower: 1 items

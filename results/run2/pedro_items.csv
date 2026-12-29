@@ -1,0 +1,217 @@
+set,system,item,n,gold_yes,pred_yes,agreement,kappa
+test,LLM abstract,1,209,0.789,0.172,0.306,-0.006
+test,LLM abstract,2,209,0.99,0.517,0.517,0.001
+test,LLM abstract,3,209,0.383,0.014,0.632,0.046
+test,LLM abstract,4,209,0.885,0.043,0.158,0.012
+test,LLM abstract,5,209,0.014,0.0,0.986,0.0
+test,LLM abstract,6,209,0.0,0.0,1.0,nan
+test,LLM abstract,7,209,0.531,0.062,0.512,0.074
+test,LLM abstract,8,209,0.746,0.144,0.368,0.065
+test,LLM abstract,9,209,0.445,0.033,0.56,0.019
+test,LLM abstract,10,209,0.947,0.445,0.488,0.068
+test,LLM abstract,11,209,0.947,0.153,0.206,0.02
+test,LLM abstract,2-11 pooled,2090,0.589,0.141,0.543,0.189
+test,keyword,1,209,0.789,0.072,0.254,0.002
+test,keyword,2,209,0.99,0.804,0.794,-0.019
+test,keyword,3,209,0.383,0.014,0.632,0.046
+test,keyword,4,209,0.885,0.014,0.129,0.004
+test,keyword,5,209,0.014,0.014,0.971,-0.015
+test,keyword,6,209,0.0,0.005,0.995,0.0
+test,keyword,7,209,0.531,0.153,0.555,0.147
+test,keyword,8,209,0.746,0.1,0.306,0.004
+test,keyword,9,209,0.445,0.019,0.574,0.048
+test,keyword,10,209,0.947,0.368,0.402,0.032
+test,keyword,11,209,0.947,0.191,0.215,-0.011
+test,keyword,2-11 pooled,2090,0.589,0.168,0.557,0.208
+"test, abstract available",LLM abstract,1,114,0.816,0.316,0.36,-0.039
+"test, abstract available",LLM abstract,2,114,0.982,0.939,0.939,0.2
+"test, abstract available",LLM abstract,3,114,0.43,0.026,0.596,0.069
+"test, abstract available",LLM abstract,4,114,0.886,0.079,0.193,0.022
+"test, abstract available",LLM abstract,5,114,0.009,0.0,0.991,0.0
+"test, abstract available",LLM abstract,6,114,0.0,0.0,1.0,nan
+"test, abstract available",LLM abstract,7,114,0.57,0.105,0.5,0.1
+"test, abstract available",LLM abstract,8,114,0.737,0.263,0.474,0.14
+"test, abstract available",LLM abstract,9,114,0.465,0.061,0.544,0.028
+"test, abstract available",LLM abstract,10,114,0.939,0.816,0.86,0.371
+"test, abstract available",LLM abstract,11,114,0.947,0.281,0.333,0.042
+"test, abstract available",LLM abstract,2-11 pooled,1140,0.596,0.257,0.643,0.347
+"test, abstract available",keyword,1,114,0.816,0.132,0.263,-0.006
+"test, abstract available",keyword,2,114,0.982,0.947,0.93,-0.027
+"test, abstract available",keyword,3,114,0.43,0.026,0.596,0.069
+"test, abstract available",keyword,4,114,0.886,0.026,0.14,0.007
+"test, abstract available",keyword,5,114,0.009,0.026,0.965,-0.013
+"test, abstract available",keyword,6,114,0.0,0.009,0.991,0.0
+"test, abstract available",keyword,7,114,0.57,0.254,0.579,0.212
+"test, abstract available",keyword,8,114,0.737,0.184,0.36,0.014
+"test, abstract available",keyword,9,114,0.465,0.035,0.57,0.08
+"test, abstract available",keyword,10,114,0.939,0.614,0.658,0.145
+"test, abstract available",keyword,11,114,0.947,0.351,0.351,-0.025
+"test, abstract available",keyword,2-11 pooled,1140,0.596,0.247,0.614,0.297
+dev,LLM abstract,1,30,0.9,0.133,0.233,0.034
+dev,LLM abstract,2,30,1.0,0.533,0.533,0.0
+dev,LLM abstract,3,30,0.633,0.033,0.333,-0.068
+dev,LLM abstract,4,30,0.9,0.0,0.1,0.0
+dev,LLM abstract,5,30,0.0,0.0,1.0,nan
+dev,LLM abstract,6,30,0.0,0.0,1.0,nan
+dev,LLM abstract,7,30,0.633,0.067,0.433,0.079
+dev,LLM abstract,8,30,0.7,0.167,0.467,0.158
+dev,LLM abstract,9,30,0.667,0.067,0.4,0.069
+dev,LLM abstract,10,30,1.0,0.467,0.467,0.0
+dev,LLM abstract,11,30,0.967,0.2,0.233,0.017
+dev,LLM abstract,2-11 pooled,300,0.65,0.153,0.497,0.167
+dev,keyword,1,30,0.9,0.033,0.133,0.008
+dev,keyword,2,30,1.0,0.867,0.867,0.0
+dev,keyword,3,30,0.633,0.0,0.367,-0.0
+dev,keyword,4,30,0.9,0.0,0.1,0.0
+dev,keyword,5,30,0.0,0.0,1.0,nan
+dev,keyword,6,30,0.0,0.0,1.0,nan
+dev,keyword,7,30,0.633,0.1,0.467,0.121
+dev,keyword,8,30,0.7,0.133,0.433,0.124
+dev,keyword,9,30,0.667,0.1,0.433,0.105
+dev,keyword,10,30,1.0,0.567,0.567,0.0
+dev,keyword,11,30,0.967,0.267,0.233,-0.068
+dev,keyword,2-11 pooled,300,0.65,0.203,0.547,0.23
+"dev, abstract available",LLM abstract,1,17,0.882,0.235,0.353,0.079
+"dev, abstract available",LLM abstract,2,17,1.0,0.941,0.941,0.0
+"dev, abstract available",LLM abstract,3,17,0.588,0.059,0.353,-0.12
+"dev, abstract available",LLM abstract,4,17,0.941,0.0,0.059,-0.0
+"dev, abstract available",LLM abstract,5,17,0.0,0.0,1.0,nan
+"dev, abstract available",LLM abstract,6,17,0.0,0.0,1.0,nan
+"dev, abstract available",LLM abstract,7,17,0.706,0.118,0.412,0.105
+"dev, abstract available",LLM abstract,8,17,0.824,0.294,0.471,0.164
+"dev, abstract available",LLM abstract,9,17,0.706,0.118,0.412,0.105
+"dev, abstract available",LLM abstract,10,17,1.0,0.824,0.824,0.0
+"dev, abstract available",LLM abstract,11,17,0.941,0.353,0.412,0.066
+"dev, abstract available",LLM abstract,2-11 pooled,170,0.671,0.271,0.588,0.288
+"dev, abstract available",keyword,1,17,0.882,0.059,0.176,0.017
+"dev, abstract available",keyword,2,17,1.0,1.0,1.0,nan
+"dev, abstract available",keyword,3,17,0.588,0.0,0.412,0.0
+"dev, abstract available",keyword,4,17,0.941,0.0,0.059,-0.0
+"dev, abstract available",keyword,5,17,0.0,0.0,1.0,nan
+"dev, abstract available",keyword,6,17,0.0,0.0,1.0,nan
+"dev, abstract available",keyword,7,17,0.706,0.176,0.471,0.164
+"dev, abstract available",keyword,8,17,0.824,0.235,0.412,0.124
+"dev, abstract available",keyword,9,17,0.706,0.176,0.471,0.164
+"dev, abstract available",keyword,10,17,1.0,0.824,0.824,0.0
+"dev, abstract available",keyword,11,17,0.941,0.471,0.412,-0.118
+"dev, abstract available",keyword,2-11 pooled,170,0.671,0.288,0.606,0.311
+pilot,LLM abstract,1,20,0.75,0.25,0.4,0.04
+pilot,LLM abstract,2,20,1.0,0.55,0.55,0.0
+pilot,LLM abstract,3,20,0.45,0.0,0.55,0.0
+pilot,LLM abstract,4,20,0.85,0.05,0.2,0.018
+pilot,LLM abstract,5,20,0.0,0.0,1.0,nan
+pilot,LLM abstract,6,20,0.0,0.0,1.0,nan
+pilot,LLM abstract,7,20,0.6,0.0,0.4,0.0
+pilot,LLM abstract,8,20,0.5,0.1,0.6,0.2
+pilot,LLM abstract,9,20,0.3,0.0,0.7,0.0
+pilot,LLM abstract,10,20,1.0,0.55,0.55,0.0
+pilot,LLM abstract,11,20,0.85,0.25,0.3,-0.037
+pilot,LLM abstract,2-11 pooled,200,0.555,0.15,0.585,0.229
+pilot,keyword,1,20,0.75,0.15,0.3,-0.037
+pilot,keyword,2,20,1.0,0.9,0.9,0.0
+pilot,keyword,3,20,0.45,0.0,0.55,0.0
+pilot,keyword,4,20,0.85,0.0,0.15,-0.0
+pilot,keyword,5,20,0.0,0.05,0.95,0.0
+pilot,keyword,6,20,0.0,0.0,1.0,nan
+pilot,keyword,7,20,0.6,0.2,0.4,-0.071
+pilot,keyword,8,20,0.5,0.05,0.55,0.1
+pilot,keyword,9,20,0.3,0.0,0.7,0.0
+pilot,keyword,10,20,1.0,0.45,0.45,0.0
+pilot,keyword,11,20,0.85,0.15,0.2,-0.074
+pilot,keyword,2-11 pooled,200,0.555,0.18,0.585,0.225
+"pilot, abstract available",LLM abstract,1,13,0.846,0.385,0.385,-0.061
+"pilot, abstract available",LLM abstract,2,13,1.0,0.846,0.846,0.0
+"pilot, abstract available",LLM abstract,3,13,0.462,0.0,0.538,0.0
+"pilot, abstract available",LLM abstract,4,13,0.769,0.077,0.308,0.049
+"pilot, abstract available",LLM abstract,5,13,0.0,0.0,1.0,nan
+"pilot, abstract available",LLM abstract,6,13,0.0,0.0,1.0,nan
+"pilot, abstract available",LLM abstract,7,13,0.692,0.0,0.308,0.0
+"pilot, abstract available",LLM abstract,8,13,0.538,0.154,0.615,0.27
+"pilot, abstract available",LLM abstract,9,13,0.385,0.0,0.615,0.0
+"pilot, abstract available",LLM abstract,10,13,1.0,0.846,0.846,0.0
+"pilot, abstract available",LLM abstract,11,13,0.846,0.385,0.385,-0.061
+"pilot, abstract available",LLM abstract,2-11 pooled,130,0.569,0.231,0.646,0.341
+"pilot, abstract available",keyword,1,13,0.846,0.231,0.231,-0.121
+"pilot, abstract available",keyword,2,13,1.0,0.923,0.923,0.0
+"pilot, abstract available",keyword,3,13,0.462,0.0,0.538,0.0
+"pilot, abstract available",keyword,4,13,0.769,0.0,0.231,0.0
+"pilot, abstract available",keyword,5,13,0.0,0.077,0.923,0.0
+"pilot, abstract available",keyword,6,13,0.0,0.0,1.0,nan
+"pilot, abstract available",keyword,7,13,0.692,0.308,0.308,-0.206
+"pilot, abstract available",keyword,8,13,0.538,0.077,0.538,0.133
+"pilot, abstract available",keyword,9,13,0.385,0.0,0.615,0.0
+"pilot, abstract available",keyword,10,13,1.0,0.692,0.692,0.0
+"pilot, abstract available",keyword,11,13,0.846,0.231,0.231,-0.121
+"pilot, abstract available",keyword,2-11 pooled,130,0.569,0.231,0.6,0.256
+full-text 40,LLM abstract,1,40,0.85,0.175,0.275,0.003
+full-text 40,LLM abstract,2,40,1.0,0.575,0.575,0.0
+full-text 40,LLM abstract,3,40,0.625,0.025,0.35,-0.051
+full-text 40,LLM abstract,4,40,0.875,0.025,0.15,0.007
+full-text 40,LLM abstract,5,40,0.0,0.0,1.0,nan
+full-text 40,LLM abstract,6,40,0.0,0.0,1.0,nan
+full-text 40,LLM abstract,7,40,0.65,0.05,0.4,0.055
+full-text 40,LLM abstract,8,40,0.65,0.175,0.525,0.205
+full-text 40,LLM abstract,9,40,0.55,0.05,0.5,0.083
+full-text 40,LLM abstract,10,40,1.0,0.55,0.55,0.0
+full-text 40,LLM abstract,11,40,0.925,0.225,0.25,-0.022
+full-text 40,LLM abstract,2-11 pooled,400,0.627,0.168,0.53,0.196
+full-text 40,LLM full text,1,40,0.85,1.0,0.85,0.0
+full-text 40,LLM full text,2,40,1.0,0.975,0.975,0.0
+full-text 40,LLM full text,3,40,0.625,0.675,0.8,0.562
+full-text 40,LLM full text,4,40,0.875,0.95,0.875,0.231
+full-text 40,LLM full text,5,40,0.0,0.0,1.0,nan
+full-text 40,LLM full text,6,40,0.0,0.0,1.0,nan
+full-text 40,LLM full text,7,40,0.65,0.625,0.925,0.838
+full-text 40,LLM full text,8,40,0.65,0.725,0.825,0.595
+full-text 40,LLM full text,9,40,0.55,0.675,0.625,0.223
+full-text 40,LLM full text,10,40,1.0,1.0,1.0,nan
+full-text 40,LLM full text,11,40,0.925,0.975,0.95,0.481
+full-text 40,LLM full text,2-11 pooled,400,0.627,0.66,0.897,0.777
+full-text 40,keyword,1,40,0.85,0.1,0.2,-0.026
+full-text 40,keyword,2,40,1.0,0.85,0.85,0.0
+full-text 40,keyword,3,40,0.625,0.0,0.375,0.0
+full-text 40,keyword,4,40,0.875,0.0,0.125,0.0
+full-text 40,keyword,5,40,0.0,0.025,0.975,0.0
+full-text 40,keyword,6,40,0.0,0.0,1.0,nan
+full-text 40,keyword,7,40,0.65,0.15,0.45,0.091
+full-text 40,keyword,8,40,0.65,0.1,0.45,0.113
+full-text 40,keyword,9,40,0.55,0.075,0.525,0.124
+full-text 40,keyword,10,40,1.0,0.575,0.575,0.0
+full-text 40,keyword,11,40,0.925,0.275,0.25,-0.085
+full-text 40,keyword,2-11 pooled,400,0.627,0.205,0.557,0.231
+"full-text 40, abstract available",LLM abstract,1,26,0.885,0.269,0.308,-0.022
+"full-text 40, abstract available",LLM abstract,2,26,1.0,0.885,0.885,0.0
+"full-text 40, abstract available",LLM abstract,3,26,0.577,0.038,0.385,-0.078
+"full-text 40, abstract available",LLM abstract,4,26,0.885,0.038,0.154,0.01
+"full-text 40, abstract available",LLM abstract,5,26,0.0,0.0,1.0,nan
+"full-text 40, abstract available",LLM abstract,6,26,0.0,0.0,1.0,nan
+"full-text 40, abstract available",LLM abstract,7,26,0.692,0.077,0.385,0.071
+"full-text 40, abstract available",LLM abstract,8,26,0.769,0.269,0.5,0.199
+"full-text 40, abstract available",LLM abstract,9,26,0.577,0.077,0.5,0.115
+"full-text 40, abstract available",LLM abstract,10,26,1.0,0.846,0.846,0.0
+"full-text 40, abstract available",LLM abstract,11,26,0.885,0.346,0.385,0.005
+"full-text 40, abstract available",LLM abstract,2-11 pooled,260,0.638,0.258,0.604,0.301
+"full-text 40, abstract available",LLM full text,1,26,0.885,1.0,0.885,0.0
+"full-text 40, abstract available",LLM full text,2,26,1.0,0.962,0.962,0.0
+"full-text 40, abstract available",LLM full text,3,26,0.577,0.692,0.731,0.428
+"full-text 40, abstract available",LLM full text,4,26,0.885,0.923,0.885,0.339
+"full-text 40, abstract available",LLM full text,5,26,0.0,0.0,1.0,nan
+"full-text 40, abstract available",LLM full text,6,26,0.0,0.0,1.0,nan
+"full-text 40, abstract available",LLM full text,7,26,0.692,0.731,0.962,0.906
+"full-text 40, abstract available",LLM full text,8,26,0.769,0.846,0.769,0.264
+"full-text 40, abstract available",LLM full text,9,26,0.577,0.731,0.615,0.172
+"full-text 40, abstract available",LLM full text,10,26,1.0,1.0,1.0,nan
+"full-text 40, abstract available",LLM full text,11,26,0.885,0.962,0.923,0.469
+"full-text 40, abstract available",LLM full text,2-11 pooled,260,0.638,0.685,0.885,0.743
+"full-text 40, abstract available",keyword,1,26,0.885,0.154,0.192,-0.054
+"full-text 40, abstract available",keyword,2,26,1.0,0.962,0.962,0.0
+"full-text 40, abstract available",keyword,3,26,0.577,0.0,0.423,-0.0
+"full-text 40, abstract available",keyword,4,26,0.885,0.0,0.115,-0.0
+"full-text 40, abstract available",keyword,5,26,0.0,0.038,0.962,0.0
+"full-text 40, abstract available",keyword,6,26,0.0,0.0,1.0,nan
+"full-text 40, abstract available",keyword,7,26,0.692,0.231,0.462,0.108
+"full-text 40, abstract available",keyword,8,26,0.769,0.154,0.385,0.103
+"full-text 40, abstract available",keyword,9,26,0.577,0.115,0.538,0.175
+"full-text 40, abstract available",keyword,10,26,1.0,0.769,0.769,0.0
+"full-text 40, abstract available",keyword,11,26,0.885,0.423,0.385,-0.101
+"full-text 40, abstract available",keyword,2-11 pooled,260,0.638,0.269,0.6,0.291

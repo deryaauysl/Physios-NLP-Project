@@ -1,0 +1,23 @@
+set,A,B,n,MAE_A_minus_B,MAE_A_minus_B_lo,MAE_A_minus_B_hi
+test,LLM abstract,guess 6,209,3.411,3.115,3.718
+test,LLM abstract,keyword,209,0.263,0.124,0.397
+"test, abstract available",LLM abstract,guess 6,114,2.325,1.974,2.658
+"test, abstract available",LLM abstract,keyword,114,-0.114,-0.316,0.088
+dev,LLM abstract,guess 6,30,3.733,3.0,4.433
+dev,LLM abstract,keyword,30,0.5,0.133,0.833
+"dev, abstract available",LLM abstract,guess 6,17,2.824,1.941,3.588
+"dev, abstract available",LLM abstract,keyword,17,0.176,-0.412,0.647
+pilot,LLM abstract,guess 6,20,3.0,2.0,3.95
+pilot,LLM abstract,keyword,20,0.2,-0.15,0.55
+"pilot, abstract available",LLM abstract,guess 6,13,2.462,1.154,3.538
+"pilot, abstract available",LLM abstract,keyword,13,-0.154,-0.538,0.231
+full-text 40,LLM abstract,guess 6,40,3.475,2.825,4.075
+full-text 40,LLM abstract,keyword,40,0.325,0.025,0.6
+full-text 40,LLM full text,LLM abstract,40,-3.775,-4.475,-3.05
+full-text 40,LLM full text,guess 6,40,-0.3,-0.65,0.05
+full-text 40,LLM full text,keyword,40,-3.45,-4.125,-2.775
+"full-text 40, abstract available",LLM abstract,guess 6,26,2.731,1.962,3.423
+"full-text 40, abstract available",LLM abstract,keyword,26,0.038,-0.346,0.385
+"full-text 40, abstract available",LLM full text,LLM abstract,26,-2.885,-3.692,-2.038
+"full-text 40, abstract available",LLM full text,guess 6,26,-0.154,-0.615,0.308
+"full-text 40, abstract available",LLM full text,keyword,26,-2.846,-3.615,-2.038

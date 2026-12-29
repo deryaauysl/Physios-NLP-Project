@@ -1,0 +1,41 @@
+trial_id,split,source,run,item1,item2,item3,item4,item5,item6,item7,item8,item9,item10,item11,item12
+T008,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Partial,Complete,Not reported,Complete,Partial
+T015,dev,full_text,2,Complete,Complete,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Not reported,Partial,Complete
+T022,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Partial
+T028,dev,full_text,2,Complete,Complete,Partial,Complete,Partial,Complete,Complete,Complete,Complete,Complete,Complete,Complete
+T031,dev,full_text,2,Complete,Complete,Partial,Partial,Complete,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T033,dev,full_text,2,Complete,Complete,Complete,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T036,dev,full_text,2,Complete,Complete,Partial,Complete,Complete,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T042,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Not reported,Not reported,Partial,Not reported
+T043,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Partial,Complete,Not reported,Partial,Partial
+T044,dev,full_text,2,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Not reported,Complete,Partial
+T045,dev,full_text,2,Complete,Complete,Complete,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T047,dev,full_text,2,Complete,Complete,Partial,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Partial,Complete
+T049,dev,full_text,2,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete
+T050,pilot,full_text,2,Complete,Complete,Partial,Complete,Not reported,Complete,Complete,Complete,Not reported,Not reported,Partial,Not reported
+T051,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Complete,Complete,Complete
+T056,pilot,full_text,2,Complete,Complete,Complete,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Partial,Complete
+T068,dev,full_text,2,Complete,Complete,Complete,Complete,Partial,Complete,Complete,Partial,Partial,Not reported,Complete,Complete
+T073,pilot,full_text,2,Complete,Complete,Complete,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T083,dev,full_text,2,Complete,Complete,Partial,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T087,pilot,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Partial,Not reported,Complete,Complete
+T091,pilot,full_text,2,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Not reported,Complete,Partial
+T100,pilot,full_text,2,Complete,Complete,Partial,Partial,Complete,Complete,Partial,Complete,Complete,Not reported,Partial,Partial
+T114,dev,full_text,2,Complete,Complete,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete,Complete
+T122,dev,full_text,2,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Partial,Complete,Not reported,Complete,Complete
+T137,dev,full_text,2,Complete,Complete,Partial,Partial,Complete,Complete,Complete,Partial,Complete,Not reported,Complete,Complete
+T139,pilot,full_text,2,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Complete,Partial
+T146,pilot,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Partial
+T149,pilot,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Not reported,Not reported
+T159,dev,full_text,2,Complete,Complete,Partial,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T168,pilot,full_text,2,Complete,Complete,Partial,Complete,Complete,Complete,Complete,Complete,Partial,Not reported,Complete,Complete
+T178,dev,full_text,2,Complete,Complete,Partial,Complete,Complete,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T187,dev,full_text,2,Complete,Complete,Partial,Partial,Complete,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T190,pilot,full_text,2,Complete,Complete,Complete,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Partial,Partial
+T202,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Partial
+T212,pilot,full_text,2,Complete,Complete,Complete,Partial,Partial,Complete,Complete,Partial,Complete,Not reported,Complete,Complete
+T214,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Partial
+T220,dev,full_text,2,Complete,Complete,Partial,Partial,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete
+T250,dev,full_text,2,Complete,Complete,Partial,Partial,Not reported,Complete,Complete,Complete,Complete,Not reported,Complete,Not reported
+T256,pilot,full_text,2,Complete,Complete,Complete,Complete,Partial,Complete,Complete,Complete,Partial,Not reported,Partial,Complete
+T257,dev,full_text,2,Complete,Complete,Partial,Complete,Partial,Complete,Complete,Complete,Complete,Not reported,Complete,Complete

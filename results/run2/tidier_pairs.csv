@@ -1,0 +1,13 @@
+comparison,metric,value,lo,hi
+LLM-Tansu,exact,0.782881,0.742678,0.821803
+LLM-Tansu,wkappa,0.658589,0.59195,0.721021
+LLM-Tansu,ICC21_total,0.511365,0.287454,0.692825
+LLM-Guzin,exact,0.664583,0.620833,0.70625
+LLM-Guzin,wkappa,0.464236,0.393459,0.529882
+LLM-Guzin,ICC21_total,0.404625,0.158351,0.603232
+Tansu-Guzin,exact,0.724426,0.6875,0.758333
+Tansu-Guzin,wkappa,0.577763,0.520378,0.63006
+Tansu-Guzin,ICC21_total,0.758595,0.587048,0.859553
+mean LLM-human minus human-human,exact,-0.000694,-0.041667,0.038927
+mean LLM-human minus human-human,wkappa,-0.01635,-0.079049,0.042884
+mean LLM-human minus human-human,ICC21_total,-0.3006,-0.499613,-0.121323

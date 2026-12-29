@@ -1,0 +1,11 @@
+comparison,metric,value,lo,hi
+LLM vs shared human label,exact,0.81268,0.767705,0.855856
+LLM vs shared human label,wkappa,0.691474,0.612526,0.763215
+humans disagree: LLM = Tansu,share,0.704545,0.626984,0.776978
+humans disagree: LLM = Guzin,share,0.272727,0.201493,0.351351
+2 humans,fleiss,0.510742,0.443757,0.570849
+2 humans + LLM,fleiss,0.489733,0.434664,0.541267
+change when LLM added,fleiss,-0.02101,-0.071337,0.027222
+LLM,mean_total_0_24,19.15,18.5,19.8
+Tansu,mean_total_0_24,17.45,16.875,18.05
+Guzin,mean_total_0_24,17.325,16.65,17.975

@@ -14,6 +14,9 @@ A zero-shot LLM (Gemini 3.8 Flash) read the title and abstract of telerehabilita
 PEDro items. **Answer: No.** Its score was about **5 points off**. Guessing "6" for every trial was about **1 point off**.
 Almost all of its errors were missed "Yes" answers, because the evidence was in the full paper and not in the abstract.
 
+**Update, Dec 2026:** with the full paper instead of the abstract, the error fell to 0.8 points on 40 trials. See
+[Run 2](#run-2-dec-2026-paid-api-test-set-and-full-texts).
+
 ## Abstract
 
 Rating trial quality with the PEDro scale takes expert time. We tested whether a zero-shot large language model
@@ -198,7 +201,105 @@ limit of 20 requests per day. Gemini 3.8 Flash (used for PEDro) had no quota lef
 
 Output files: `results/predictions_TIDIER_gemini-3.6-flash.csv`, `results/tidier_llm_vs_raters_gemini-3.6-flash.csv`.
 
-## Conclusion
+## Run 2 (Dec 2026): paid API, test set and full texts
+
+Same model (Gemini 3.8 Flash), same zero-shot prompts, temperature 0. This run fills the gaps of the first run: the
+PEDro test set, and full-text PDFs for the 40 trials rated by our physiotherapists. The sections above describe the first
+run and are unchanged. The 26 dev trials of the first run are reused, not re-run.
+
+**Hypothesis 1, PEDro: can the AI give the PEDro score?** (MAE in points, 95% CI)
+
+| Trials | AI, abstract | AI, full text | Guess "6" | Keyword rules |
+|---|---|---|---|---|
+| Test, all (209; 95 have no abstract) | 4.48 [4.23, 4.75] | – | **1.07** [0.95, 1.19] | 4.22 [4.01, 4.43] |
+| Test, abstract available (114) | 3.39 [3.12, 3.68] | – | **1.07** [0.91, 1.24] | 3.51 [3.25, 3.76] |
+| Dev (30) | 4.97 [4.27, 5.63] | – | **1.23** [0.97, 1.53] | 4.47 [3.90, 5.07] |
+| Pilot (20) | 4.05 [3.25, 4.85] | – | **1.05** [0.70, 1.40] | 3.85 [3.10, 4.55] |
+| Full-text trials (40: 27 dev, 13 pilot) | 4.60 [4.03, 5.18] | **0.83** [0.60, 1.08] | 1.13 [0.88, 1.38] | 4.28 [3.75, 4.80] |
+| ↳ abstract available (26) | 3.81 [3.15, 4.42] | **0.92** [0.62, 1.27] | 1.08 [0.77, 1.39] | 3.77 [3.19, 4.35] |
+
+- From the abstract, the AI fails on the test set too: 3.41 points worse than guessing "6" (paired CI 3.12 to 3.72).
+- With the full text, on the same 40 trials, the error drops by 3.78 points (CI 3.05 to 4.48); on the 26 trials that have
+  an abstract, by 2.88 (CI 2.04 to 3.69). Items 2–11: agreement 53% → 90%, κ 0.20 → 0.78. Total-score ICC 0.04 → 0.70.
+  Within ±1 point: 90%.
+- Full text vs guessing "6": 0.30 points better, but the CI includes 0 (−0.65 to 0.05) and the gain is below our 0.5-point
+  threshold, so this is **not** a proven advantage in MAE. Weakest full-text item: item 9, intention to treat (κ 0.22).
+
+*In one sentence:* the AI cannot score PEDro from abstracts, but with the full paper it comes close to the experts.
+
+**Hypothesis 2, TIDieR: does the AI agree with our two physiotherapists?** (40 trials, full text)
+
+| Pair | Exact agreement | Weighted κ | Total-score ICC(2,1) |
+|---|---|---|---|
+| AI – Tansu | 78.3% [74.3, 82.2] | 0.66 [0.59, 0.72] | 0.51 [0.29, 0.69] |
+| AI – Güzin | 66.5% [62.1, 70.6] | 0.46 [0.39, 0.53] | 0.40 [0.16, 0.60] |
+| Tansu – Güzin | 72.4% [68.8, 75.8] | 0.58 [0.52, 0.63] | 0.76 [0.59, 0.86] |
+
+- Here "Unclear" counts as "Partial" (the AI has no "Unclear" label), so Tansu – Güzin is 72.4%, not 71.0% as above.
+- Items: the AI agrees with the raters about as well as they agree with each other (mean κ difference −0.02, CI −0.08 to 0.04).
+- Total scores: agreement is clearly lower (ICC difference −0.30, CI −0.50 to −0.12). The AI is more generous: 19.2 of 24
+  points on average, raters 17.5 and 17.3. It scores higher on 8 of 12 items, most on "When and how much" and "Tailoring",
+  and lower on "Modifications".
+- Where both raters gave the same label, the AI gave it too in 81.3% of cases [76.8, 85.6]. Where they differed, it sided
+  with Tansu in 70% and with Güzin in 27%.
+- Adding the AI as a third rater does not clearly change agreement: Fleiss' κ 0.51 → 0.49 (change −0.02, CI −0.07 to 0.03).
+- The Consensus sheet holds only labels on which both raters already agreed, so it adds no separate comparison yet.
+
+*In one sentence:* item by item the AI behaves like a third rater, but it gives higher total scores.
+
+**Model comparison: is a larger model better?** Gemini 4 Carbon got the same prompts and the same inputs.
+
+| Measure | Gemini 3.8 Flash | Gemini 4 Carbon | Tansu – Güzin |
+|---|---|---|---|
+| PEDro MAE, full text (40) | 0.83 [0.60, 1.08] | 0.70 [0.45, 0.98] | – |
+| PEDro exact / within 1 point, full text | 32.5% / 90.0% | 50.0% / 85.0% | – |
+| PEDro item κ, full text | 0.78 | 0.77 | – |
+| PEDro total-score ICC, full text | 0.70 | 0.69 | – |
+| PEDro MAE, abstract (229 rated by both) | 4.77 [4.53, 5.01] | 4.55 [4.34, 4.74] | – |
+| PEDro MAE, abstract (all 259) | 4.50 | 4.27* | – |
+| TIDieR agreement / κ / ICC with Tansu | 78.3% / 0.66 / 0.51 | 76.8% / 0.66 / 0.67 | 72.4% / 0.58 / 0.76 |
+| TIDieR agreement / κ / ICC with Güzin | 66.5% / 0.46 / 0.40 | 66.5% / 0.49 / 0.60 | 72.4% / 0.58 / 0.76 |
+| TIDieR match where both raters agree | 81.3% | 80.4% | – |
+| TIDieR mean total (0–24) | 19.15 | 17.13 | 17.45 / 17.33 |
+
+\* 229 trials rated, 30 projected (Flash's result on all trials plus the paired difference on the common trials).
+
+- With full texts there is no proven difference: PEDro MAE -0.13 [-0.28, 0.03], mean TIDieR κ with the raters
+  0.01 [-0.04, 0.07] (Carbon minus Flash).
+- Carbon is less generous on TIDieR: its mean total and its total-score ICC are closer to the raters'.
+- From abstracts both models fail. Carbon's small gain there comes only from trials without an abstract.
+
+*In one sentence:* full text matters far more than a larger model.
+
+![PEDro error: abstract vs full text](results/figures/1_pedro_error.png)
+![PEDro error by model](results/figures/5_models_pedro.png)
+![TIDieR agreement by model](results/figures/6_models_tidier.png)
+
+All tables: [`results/final_summary.md`](results/final_summary.md). Turkish summary for the team:
+[`results/takim_ozeti.md`](results/takim_ozeti.md).
+
+**Limits:** the 40 full-text trials are dev and pilot trials, not test trials. One run per trial and model. The AI may have
+seen some papers during its training. All 435 AI quotes were searched in the PDFs: 383 were found word for word; the other
+52 are marked in the workbook and need a manual check. The quotes themselves are kept out of this repository (copyright).
+
+```bash
+pip install -r requirements.txt    # key in .env as GEMINI_API_KEY=... (ignored by git); PDFs in pdfs/<TRIAL_ID>.pdf
+python src/run2.py --task tidier_fulltext --dry-run        # lists pending calls, sends nothing
+python src/run2.py --task tidier_fulltext
+python src/run2.py --task pedro_fulltext
+python src/run2.py --task pedro_abstract --split test      # also: dev, pilot
+python src/evaluate_run2.py --part pedro
+python src/evaluate_run2.py --part tidier
+python src/export_llm_sheet.py     # adds the sheet Rater_LLM to the annotation workbook
+python src/run2.py --task pedro_fulltext --model gemini-4-carbon --budget 20   # second model, own files
+for p in pedro tidier quotes models_pedro models_tidier; do python src/final_tables.py --part $p; done
+python src/build_charts.py && python src/build_reports.py   # workbook, charts, summaries
+```
+
+`run2.py` resumes where it stopped and stops at a quota error or at the budget limit (`--budget`, default $10).
+Outputs are in `results/run2/`. The raw answers (`raw_*.jsonl`) and the PDFs stay local because of copyright.
+
+## Conclusion (first run)
 
 - **Answer:** No. From the abstract alone, the AI cannot give PEDro scores. It needs the full paper.
 - **What we learned:** the AI does not invent evidence. It misses evidence that the abstract does not contain.
@@ -237,6 +338,11 @@ Seeds: split 2026 · bootstrap 2026 · AI temperature 0. Versions: Python 3.12, 
 | `src/llm_tidier.py` | zero-shot LLM: 12 TIDieR labels + quotes per trial (full-text PDF if present, else abstract) |
 | `src/evaluate_tidier_llm.py` | LLM TIDieR labels vs both raters: agreement, weighted κ, completeness |
 | `src/tidier_analysis.py` | TIDieR inter-rater reliability (ICC, weighted κ, agreement) and completeness per item / trial |
+| `src/run2.py` | run 2: PEDro (abstract, full text) and TIDieR (full text) with any listed Gemini model; resumes, budget limit |
+| `src/evaluate_run2.py`, `src/final_tables.py` | run 2 metrics, paired comparisons, model comparison, quote check |
+| `src/export_llm_sheet.py` | adds the sheet Rater_LLM to the TIDieR workbook |
+| `src/build_charts.py`, `src/build_reports.py` | charts, Excel workbook, English and Turkish summaries |
+| `results/run2/`, `results/figures/` | run 2 predictions and tables (model name in the file name), charts |
 | `results/` | all PEDro prediction and result tables, two error analysis files, TIDieR results (`tidier_*.csv`) |
 | `data/` | split file and the test-split hash |
 | `annotation/` | TIDieR form and the merged ratings of both raters |

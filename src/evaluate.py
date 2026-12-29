@@ -41,6 +41,7 @@ def main():
     gold = {r["trial_id"]: r for r in csv.DictReader(open(ROOT / "data/trials.csv", encoding="utf-8"))}
     res, items_out = [], []
     for fp in sorted(glob.glob(str(ROOT / "results/predictions_*.csv"))):
+        if "predictions_TIDIER_" in fp: continue  # TIDieR labels, not PEDro scores
         system = Path(fp).stem.replace("predictions_", "")
         preds = [p for p in csv.DictReader(open(fp)) if p["split"] == a.split]
         if a.subset == "abstract":

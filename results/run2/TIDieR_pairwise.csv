@@ -1,0 +1,5 @@
+Pair,N_trials,Exact_agreement_pct,Exact_agreement_pct_CI_low,Exact_agreement_pct_CI_high,Weighted_kappa,Weighted_kappa_CI_low,Weighted_kappa_CI_high,Total_ICC,Total_ICC_CI_low,Total_ICC_CI_high
+LLM - Tansu,40,78.29,74.27,82.18,0.66,0.59,0.72,0.51,0.29,0.69
+LLM - Guzin,40,66.46,62.08,70.63,0.46,0.39,0.53,0.4,0.16,0.6
+Tansu - Guzin,40,72.44,68.75,75.83,0.58,0.52,0.63,0.76,0.59,0.86
+Difference: mean LLM-human minus human-human,40,-0.07,-4.17,3.89,-0.02,-0.08,0.04,-0.3,-0.5,-0.12

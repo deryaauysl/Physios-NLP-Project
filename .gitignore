@@ -7,3 +7,12 @@ results/raw_LLM_*.jsonl
 node_modules/
 __pycache__/
 results/raw_TIDIER_*.jsonl
+# copyrighted full texts and PEDro export
+pdfs
+pedro ve TIDIER makaleler/
+results/run2/raw_*.jsonl
+*.backup.xlsx
+# contain sentences from the papers: local only
+results/run2/Quotes_check.csv
+results/final_summary.xlsx
+*.local.xlsx

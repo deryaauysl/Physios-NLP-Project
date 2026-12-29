@@ -1,0 +1,13 @@
+item_no,item,LLM-Tansu_exact,LLM-Tansu_wkappa,LLM-Guzin_exact,LLM-Guzin_wkappa,Tansu-Guzin_exact,Tansu-Guzin_wkappa,n_humans_agree,LLM_matches_shared,LLM_minus_human_mean_points,lo,hi,direction
+1,Brief name,1.0,nan,1.0,nan,1.0,nan,40,1.0,0.0,0.0,0.0,no clear difference
+2,Why,1.0,nan,0.775,0.0,0.775,0.0,31,1.0,0.1125,0.05,0.175,LLM higher
+3,What: materials,0.5,-0.127,0.5,-0.063,0.65,0.2,26,0.5,0.0625,-0.15,0.2625,no clear difference
+4,What: procedures,0.65,0.28,0.6,0.194,0.6,0.128,24,0.708,0.15,0.0,0.3,no clear difference
+5,Who provided,0.75,0.461,0.675,0.34,0.7,0.302,28,0.821,0.15,0.0125,0.3,LLM higher
+6,How,0.975,0.0,0.7,-0.048,0.725,0.0,29,0.966,0.1125,0.025,0.2,LLM higher
+7,Where,0.95,0.474,0.775,0.244,0.725,0.076,29,1.0,0.1125,0.0375,0.1875,LLM higher
+8,When and how much,0.525,0.191,0.65,0.3,0.675,0.35,27,0.63,0.4125,0.2875,0.5375,LLM higher
+9,Tailoring,0.564,0.328,0.55,0.308,0.744,0.583,29,0.586,0.384615,0.230769,0.551282,LLM higher
+10,Modifications,0.95,0.836,0.6,0.376,0.65,0.487,26,0.923,-0.175,-0.3125,-0.05,LLM lower
+11,How well: planned,0.825,0.638,0.575,0.273,0.7,0.507,28,0.786,0.1875,0.05,0.3375,LLM higher
+12,How well: actual,0.7,0.564,0.575,0.362,0.75,0.674,30,0.7,0.25,0.075,0.4375,LLM higher
