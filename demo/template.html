@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team 21 demo</title>
+<style>
+:root{--navy:#173342;--ink:#122c3a;--teal:#007e83;--orange:#c55b32;--muted:#536b76;--tint:#e6f0f1;--line:#c9d6da;--mint:#b8e5e2;--peach:#fbe7de}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.4 Calibri,Carlito,"Segoe UI",system-ui,sans-serif}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+header{background:var(--navy);color:#fff;padding:12px 28px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+h1{font-size:22px;margin:0;margin-right:auto}
+header select{background:#fff;color:var(--ink);border:0;border-radius:6px;padding:7px 10px;width:430px;max-width:100%}
+.tabs{display:flex;gap:6px}.tabs button{background:none;border:1px solid #57727f;color:#fff;border-radius:6px;padding:6px 14px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--mint);color:var(--navy);border-color:var(--mint);font-weight:700}
+main{padding:16px 28px 24px;max-width:1500px;margin:auto}
+.picks{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--muted)}
+.picks button{background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer;color:var(--ink)}
+.picks button[aria-pressed=true]{border-color:var(--teal);color:var(--teal);font-weight:700}
+h2{font-size:21px;line-height:1.25;margin:12px 0 2px;text-wrap:balance}.src{color:var(--muted);margin:0 0 14px}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+.step{text-align:left;border:2px solid transparent;background:var(--tint);border-radius:10px;padding:10px 16px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.step[disabled]{cursor:default;color:inherit}.step.later{opacity:.5}.step.next{border-color:var(--teal)}
+.step b{display:block;font-size:18px}.step small{color:var(--muted);font-size:15px}
+.num{font-size:44px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}.num i{font-size:18px;font-style:normal;color:var(--muted);font-weight:400}
+.abs .num{color:var(--orange)}.full .num{color:var(--teal)}
+.work{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+table{border-collapse:collapse;width:100%}
+th{background:var(--navy);color:#fff;font-weight:700;padding:7px 10px;text-align:center}th:first-child,td:first-child{text-align:left}
+td{border-bottom:1px solid var(--line);padding:0 10px;height:38px;text-align:center}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f4f8f8}tbody tr.sel{background:var(--tint)}
+td button{all:unset;cursor:pointer;display:block;width:100%;padding:7px 0}td button:focus-visible{outline:3px solid var(--orange)}
+.y{color:var(--teal);font-weight:700}.n{color:var(--muted)}.wait{color:#a9b8be}
+.bad{background:var(--peach);box-shadow:inset 0 0 0 2px var(--orange)}
+.panel{background:var(--tint);border-radius:10px;padding:16px 20px;min-height:300px}
+.panel h3{margin:0 0 8px;font-size:19px;color:var(--teal)}.panel h4{margin:14px 0 3px;font-size:15px;color:var(--muted)}
+.panel p{margin:0;font-size:17px;overflow-wrap:anywhere}.panel .q{background:#fff;border-radius:6px;padding:9px 12px}
+.none{color:var(--orange);font-weight:700}
+details{margin-top:14px}summary{cursor:pointer;color:var(--muted)}details p{font-size:15px;max-height:210px;overflow:auto;margin-top:6px}
+.foot{color:var(--muted);font-size:14px;margin-top:14px}
+@media(max-width:900px){.work>*{min-width:0}td,th{padding-left:5px;padding-right:5px}.work,.scores{grid-template-columns:1fr}main,header{padding-left:16px;padding-right:16px}}
+</style></head><body>
+<header><h1>Can AI rate trials like the experts?</h1>
+<select id="trial" aria-label="Choose a trial"></select>
+<div class="tabs"><button id="tPedro">PEDro</button><button id="tTidier">TIDieR</button></div></header>
+<main><div class="picks" id="picks"></div><h2 id="title"></h2><p class="src" id="src"></p>
+<div class="scores" id="scores"></div>
+<div class="work"><div><table><thead id="head"></thead><tbody id="body"></tbody></table></div><aside class="panel" id="panel" aria-live="polite"></aside></div>
+<p class="foot">Recorded answers of Gemini 3.8 Flash from our experiment, replayed offline. No live AI call. Space: next step. R: start again.</p></main>
+<script>
+const D=/*DATA*/[];
+const ITEMS=["Eligibility criteria (not in the score)","Random allocation","Hidden allocation","Similar groups at start","Blinded patients","Blinded therapists","Blinded assessors","Follow-up over 85%","Intention to treat","Comparison between groups","Point and spread values"];
+const PICKS=[["T015","AI gets it right"],["T139","AI is too generous"],["T114","Who is right?"]];
+const PSTEPS=[["abs","AI reads the abstract"],["full","AI reads the full paper"],["gold","Show the PEDro score"]];
+const TSTEPS=[["ai","AI reads the full paper"],["r1","Show Tansu"],["r2","Show Güzin"]];
+const PTS={"Complete":2,"Partial":1,"Unclear":1,"Not reported":0};
+const $=i=>document.getElementById(i), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let cur=D.find(t=>t.id==="T015")||D[0],tab="pedro",step=0,shown=0,sel=2,timer=null;
+const steps=()=>tab==="pedro"?PSTEPS:TSTEPS, list=()=>cur[tab];
+const visible=(s,i)=>s<step-1||(s===step-1&&i<shown), busy=()=>step>0&&shown<list().length;
+const total=k=>tab==="pedro"?cur.total[k]:cur.tidier.reduce((a,r)=>a+(PTS[r[k]]||0),0);
+function reset(){clearInterval(timer);step=0;shown=0;sel=2;draw()}
+function next(){
+  if(busy()){clearInterval(timer);shown=list().length;return draw()}
+  if(step>=steps().length)return;
+  step++;shown=0;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches||steps()[step-1][0]==="gold"){shown=list().length;
+    if(steps()[step-1][0]==="gold"){const m=list().findIndex(r=>r.full!==r.gold);if(m>=0)sel=m}return draw()}
+  draw();timer=setInterval(()=>{shown++;if(!busy())clearInterval(timer);draw()},170)}
+function draw(){
+  $("trial").value=cur.id;$("title").textContent=cur.title;$("src").textContent=cur.id+" · "+cur.journal;
+  $("tPedro").setAttribute("aria-pressed",tab==="pedro");$("tTidier").setAttribute("aria-pressed",tab==="tidier");
+  [...$("picks").querySelectorAll("button")].forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===cur.id));
+  const max=tab==="pedro"?10:24;
+  $("scores").replaceChildren(...steps().map(([k,label],i)=>{
+    const b=el("button","step "+k+(i===step&&!busy()?" next":i>=step?" later":""));b.disabled=i!==step||busy();b.onclick=next;
+    const l=el("span");l.append(el("b","",label));
+    const done=i<step-1||(i===step-1&&!busy());let sub="";
+    if(k==="abs"&&!cur.abstract)sub="No abstract in PEDro: title only";
+    if(tab==="pedro"&&k!=="gold"&&step===3){const d=total(k)-total("gold");sub=d===0?"same score as PEDro":Math.abs(d)+(Math.abs(d)===1?" point":" points")+(d>0?" too high":" too low")}
+    if(sub)l.append(el("small","",sub));
+    const n=el("span","num",done?String(total(k)):"–");n.append(el("i",""," / "+max));b.append(l,n);return b}));
+  const hr=el("tr");["Item",...(tab==="pedro"?["Abstract","Full paper","PEDro"]:["AI","Tansu","Güzin"])].forEach(h=>{const t=el("th","",h);t.scope="col";hr.append(t)});$("head").replaceChildren(hr);
+  $("body").replaceChildren(...list().map((r,i)=>{
+    const tr=el("tr",i===sel?"sel":"");tr.onclick=()=>{sel=i;draw()};
+    const td=el("td"),b=el("button","",(i+1)+"  "+(tab==="pedro"?ITEMS[i]:r.item));td.append(b);tr.append(td);
+    steps().forEach(([k],s)=>{const v=r[k],on=visible(s,i);let c="wait",x="·";
+      if(on&&tab==="pedro"){c=v?"y":"n";x=v?"Yes":"No"}else if(on){c=v==="Complete"?"y":"n";x=v}
+      if(tab==="pedro"&&k==="full"&&visible(2,i)&&v!==r.gold)c+=" bad";
+      tr.append(el("td",c,x))});return tr}));
+  panel()}
+function panel(){
+  const r=list()[sel],p=$("panel"),out=[el("h3","",(sel+1)+". "+(tab==="pedro"?ITEMS[sel]:r.item))];
+  const block=(h,ans,q)=>{out.push(el("h4","",h+": "+ans));out.push(q?el("p","q","“"+q+"”"):el("p","none","The AI gave no quote."))};
+  if(tab==="pedro"){
+    if(visible(0,sel))block(cur.abstract?"From the abstract":"From the title",r.abs?"Yes":"No",r.qa);
+    if(visible(1,sel))block("From the full paper",r.full?"Yes":"No",r.qf);
+    if(visible(2,sel)){out.push(el("h4","","PEDro"));out.push(el("p","",(r.gold?"Yes":"No")+(r.gold===r.full?": same as the AI with the full paper.":": different from the AI with the full paper.")));
+      if(r.why){out.push(el("h4","","Our reading of this error (first pass, to be confirmed)"));out.push(el("p","",r.why+"."))}}
+  }else{
+    if(visible(0,sel))block("AI",r.ai,r.q);
+    if(visible(1,sel)){out.push(el("h4","","Tansu"));out.push(el("p","",r.r1))}
+    if(visible(2,sel)){out.push(el("h4","","Güzin"));out.push(el("p","",r.r2))}}
+  if(out.length===1)out.push(el("p","","Press the first button. Then click an item to see the sentence the AI used."));
+  if(tab==="pedro"){const d=el("details");d.open=step===0;d.append(el("summary","","Abstract"),el("p","",cur.abstract||"PEDro has no abstract for this trial."));out.push(d)}
+  p.replaceChildren(...out)}
+D.forEach(t=>{const o=el("option","",t.id+" · "+t.title);o.value=t.id;$("trial").append(o)});
+const go=id=>{cur=D.find(t=>t.id===id);reset()};
+$("trial").onchange=e=>{go(e.target.value);e.target.blur()};
+$("picks").append("Start with:",...PICKS.filter(([i])=>D.some(t=>t.id===i)).map(([i,l])=>{const b=el("button","",i+" · "+l);b.dataset.id=i;b.onclick=()=>go(i);return b}));
+$("tPedro").onclick=()=>{tab="pedro";reset()};$("tTidier").onclick=()=>{tab="tidier";reset()};
+document.addEventListener("keydown",e=>{if(e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey)return;
+  if(e.key===" "){e.preventDefault();next()}else if(e.key==="r"||e.key==="R")reset()});
+document.addEventListener("keyup",e=>{if(e.key===" "&&e.target.tagName==="BUTTON")e.preventDefault()});
+reset();
+</script></body></html>

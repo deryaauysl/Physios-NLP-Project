@@ -6,6 +6,10 @@ Tansu Birinci Olgun (research lead) · Güzin Kaya Aytutuldu · Derya Uysal
 
 📊 Final presentation: [`slides/Team21_Final.pdf`](slides/Team21_Final.pdf)
 
+🖥️ Demo (offline, recorded AI answers): download [`demo/index.html`](demo/index.html) and open it in a browser. Guide: [`demo/README.md`](demo/README.md)
+
+![Demo: trial T015](demo/screenshot.png)
+
 ---
 
 ## TL;DR
@@ -45,7 +49,8 @@ Full texts are needed. The test-set model run could not be completed because of 
 
 - The test set is locked and was never used for tuning. The AI is not trained.
 - The split is frozen with seed 2026. `data/split_manifest.json` holds the SHA-256 of the test IDs.
-- Abstracts are copyrighted, so the raw export and abstracts are **not** in this repository (see [Reproduce](#reproduce)).
+- Abstracts are copyrighted, so the raw export is **not** in this repository (see [Reproduce](#reproduce)). The demo page
+  shows the abstracts and short quotes of the 40 full-text trials.
 
 ## Method
 
@@ -280,7 +285,7 @@ All tables: [`results/final_summary.md`](results/final_summary.md). Turkish summ
 
 **Limits:** the 40 full-text trials are dev and pilot trials, not test trials. One run per trial and model. The AI may have
 seen some papers during its training. All 435 AI quotes were searched in the PDFs: 383 were found word for word; the other
-52 are marked in the workbook and need a manual check. The quotes themselves are kept out of this repository (copyright).
+52 are marked in the workbook and need a manual check. Apart from the demo page, the quotes are kept out of this repository (copyright).
 
 ```bash
 pip install -r requirements.txt    # key in .env as GEMINI_API_KEY=... (ignored by git); PDFs in pdfs/<TRIAL_ID>.pdf
@@ -308,7 +313,7 @@ Outputs are in `results/run2/`. The raw answers (`raw_*.jsonl`) and the PDFs sta
 
 ## Reproduce
 
-The raw PEDro export and abstracts are not committed (copyright, PEDro terms of use). Place
+The raw PEDro export is not committed (copyright, PEDro terms of use). Place
 `data/raw/PEDro_11112026.ris` (SHA-256 `195e6f66…`) to reproduce.
 
 **Main results table, non-AI rows (one command, Python ≥ 3.9, standard library only):**
@@ -346,6 +351,7 @@ Seeds: split 2026 · bootstrap 2026 · AI temperature 0. Versions: Python 3.12, 
 | `results/` | all PEDro prediction and result tables, two error analysis files, TIDieR results (`tidier_*.csv`) |
 | `data/` | split file and the test-split hash |
 | `annotation/` | TIDieR form and the merged ratings of both raters |
+| `demo/`, `src/build_demo.py` | offline demo with recorded AI answers, and the script that builds it |
 | `slides/` | mid-project and final presentations (+ build scripts) |
 
 ## Changes since the mid-project
