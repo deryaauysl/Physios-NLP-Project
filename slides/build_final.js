@@ -1,4 +1,5 @@
-// Team 21 final deck. node slides/build_final.js -> slides/Team21_Final.pptx
+// Team 21 final deck. node slides/build_final.js            -> slides/Team21_Final.pptx
+//                    node slides/build_final.js --extended -> slides/Team21_Final_extended.pptx (+ evaluation, main results table, error analysis)
 const pptxgen = require("pptxgenjs");
 const path = require("path");
 const fs = require("fs");
@@ -7,6 +8,7 @@ const NAVY = "173342", INK = "122C3A", TEAL = "007E83", ORANGE = "C55B32", MUTED
   TINT = "E6F0F1", WHITE = "FFFFFF", LINE = "C9D6DA", MINT = "B8E5E2";
 const LOGO = path.join(__dirname, "gtu_logo.png");
 const FONT = "Calibri";
+const EXT = process.argv.includes("--extended");
 
 const pres = new pptxgen();
 pres.layout = "LAYOUT_16x9"; // 10 x 5.625
@@ -113,6 +115,48 @@ const AX = () => ({ catAxisLabelFontSize: 14, catAxisLabelColor: INK, catAxisLab
   s.addNotes(`All ${all.N} trials have a confirmed PEDro score: 20 pilot, 30 development, ${test.N} test. An abstract was available for ${pick(O, { Set: "Abstract available" }).N} of them; for the others the AI saw only the title. The ${fFull.N} full papers are the ones our two physiotherapists rated.`);
 }
 
+// ---------- Extended deck: evaluation method ----------
+if (EXT) {
+  const s = pres.addSlide({ masterName: "CONTENT" });
+  s.addText("How we measure", { placeholder: "title" });
+  [["Main metric", "PEDro: average error in points (MAE). Lower is better."],
+   ["Baselines", "Guess “6” (the median score) for every trial, and simple keyword rules."],
+   ["95% range", "We redraw the trials at random 5,000 times (bootstrap) and keep the middle 95% of the results."],
+   ["Real difference", "At least 0.5 points, and the whole 95% range is on one side of zero."],
+   ["TIDieR", "Same label (%), weighted kappa for items, ICC for total scores."]].forEach(([h, b], i) => {
+    const y = 1.08 + i * 0.8;
+    card(s, 0.45, y, 2.3, 0.66);
+    T(s, h, { x: 0.65, y, w: 2.0, h: 0.66, fontSize: 16, bold: true, color: TEAL, valign: "middle" });
+    T(s, b, { x: 3.0, y, w: 6.55, h: 0.66, fontSize: 16, valign: "middle" });
+  });
+  s.addNotes("The metric, the baseline and the 0.5-point threshold for PEDro were fixed before we saw any AI result. Bootstrap: whole trials are drawn with replacement, 5,000 times, seed 2026; the 2.5th and 97.5th percentiles are the limits. When two systems are compared, we resample the difference on the same trials (paired). Temperature is 0 and there is one run per trial, so the range shows uncertainty from the choice of trials, not from repeated AI runs.");
+}
+
+// ---------- Extended deck: main results table ----------
+if (EXT) {
+  const s = pres.addSlide({ masterName: "CONTENT" });
+  s.addText("Main result: the AI needs the full paper", { placeholder: "title" });
+  const FT = "full-text 40", w1 = (set, sys) => pc(100 * base(set, sys).within1), m = (set, sys) => { const r = base(set, sys); return `${d2(r.MAE)} [${d2(r.MAE_lo)}, ${d2(r.MAE_hi)}]`; };
+  const c = (t, o) => ({ text: t, options: Object.assign({ align: "center" }, o) }), HC = (t) => ({ text: t, options: { bold: true, color: WHITE, fill: { color: NAVY }, align: "center" } });
+  const best = { bold: true, color: TEAL, fill: { color: TINT } };
+  s.addTable([[H("PEDro error [95% range]"), HC(`Test set, ${test.N} trials`), HC(`Full-paper set, ${fFull.N} trials`), HC("Within 1 point*")],
+    ["Baseline: guess “6”", c(m("test", "guess 6")), c(m(FT, "guess 6")), c(w1(FT, "guess 6"))],
+    ["Baseline: keyword rules", c(m("test", "keyword")), c(m(FT, "keyword")), c(w1(FT, "keyword"))],
+    ["AI, title + abstract", c(m("test", "LLM abstract")), c(m(FT, "LLM abstract")), c(w1(FT, "LLM abstract"))],
+    [{ text: "AI, full paper", options: best }, c("not run", { color: MUTED, fill: { color: TINT } }), c(m(FT, "LLM full text"), best), c(w1(FT, "LLM full text"), best)]],
+    Object.assign({}, TB, { x: 0.45, y: 1.05, w: 9.1, colW: [2.95, 2.25, 2.35, 1.55], fontSize: 14, rowH: 0.42 }));
+  const pr = (B) => { const r = PAIRED.find((x) => x.set === FT && x.A === "LLM full text" && x.B === B); return [d2(r.MAE_A_minus_B), `[${d2(r.MAE_A_minus_B_lo)}, ${d2(r.MAE_A_minus_B_hi)}]`]; };
+  [["vs AI with abstract", pr("LLM abstract"), "real difference", TEAL], ["vs keyword rules", pr("keyword"), "real difference", TEAL], ["vs guess “6”", pr("guess 6"), "not proven", ORANGE]].forEach(([h, [v, r], t, col], i) => {
+    const x = 0.45 + i * 3.1;
+    card(s, x, 3.4, 2.9, 1.5);
+    T(s, h, { x: x + 0.15, y: 3.48, w: 2.6, h: 0.3, fontSize: 14, color: MUTED });
+    T(s, [{ text: v, options: { fontSize: 28, bold: true, color: col } }, { text: "  " + r, options: { fontSize: 14 } }], { x: x + 0.15, y: 3.8, w: 2.65, h: 0.55, valign: "middle" });
+    T(s, t, { x: x + 0.15, y: 4.42, w: 2.6, h: 0.35, fontSize: 16, bold: true, color: col });
+  });
+  T(s, `Cards: error of the AI with the full paper minus the other system, same ${fFull.N} trials.   * Full-paper set.`, { x: 0.45, y: 5.0, w: 8.6, h: 0.25, fontSize: 11, color: MUTED });
+  s.addNotes(`Read the last row first. With the full paper the error is ${d2(fFull.MAE)} points. Guessing 6 gives ${d2(base(FT, "guess 6").MAE)} on the same trials, because most trials score close to 6. The AI is ${d2(-pr("guess 6")[0])} better, but the range includes zero and the gain is below 0.5, so we do not claim that it beats the guess. A guess also gives no item answers; the AI agrees with PEDro on ${pc(fFull.Item_agreement_pct)} of the scored items. The full-paper trials are pilot and development trials. The full papers of the test set were not run.`);
+}
+
 // ---------- 4. Result 1 ----------
 {
   const s = pres.addSlide({ masterName: "CONTENT" });
@@ -143,6 +187,25 @@ const AX = () => ({ catAxisLabelFontSize: 14, catAxisLabelColor: INK, catAxisLab
   T(s, "same answer as PEDro, all scored items", { x: 6.8, y: 2.1, w: 2.6, h: 0.8, fontSize: 14 });
   T(s, [{ text: "Still weak: ", options: { bold: true, color: ORANGE } }, { text: "intention to treat, even with the full paper." }], { x: 6.8, y: 3.4, w: 2.7, h: 1.2, fontSize: 16 });
   s.addNotes("An abstract often says that patients were randomized, but not that the allocation was hidden. Experts find this in the full paper, and so does the AI.");
+}
+
+// ---------- Extended deck: error analysis ----------
+const ERR = EXT ? table("error_analysis_pedro_fulltext") : [];
+if (EXT) {
+  const s = pres.addSlide({ masterName: "CONTENT" });
+  const n = (k) => ERR.filter((r) => r.code === k).length, fp = ERR.filter((r) => r.type === "FP").length, answers = 11 * fFull.N;
+  s.addText(`Error analysis: all ${ERR.length} errors with the full paper`, { placeholder: "title" });
+  T(s, [{ text: `${ERR.length} of ${answers} answers differ from PEDro. `, options: { bold: true } }, { text: `In ${fp} the AI said Yes and PEDro No; in ${ERR.length - fp} the reverse.` }], { x: 0.45, y: 0.95, w: 9.1, h: 0.35, fontSize: 15, valign: "middle" });
+  const row = (h, k, ex, col) => [{ text: h, options: { bold: true } }, { text: String(n(k)), options: { bold: true, fontSize: 20, color: col || TEAL, align: "center" } }, { text: ex }];
+  s.addTable([[H("Type of error"), { text: "Errors", options: { bold: true, color: WHITE, fill: { color: NAVY }, align: "center" } }, H("Example")],
+    row("AI says Yes without a clear statement", "A", "T214: 21 of 152 patients left out of the analysis. The AI still accepted “intention to treat”.", ORANGE),
+    row("Paper unclear, or it supports the AI", "D", "T114: the paper says “assessor-blinded”, but PEDro says No."),
+    row("AI misses evidence in the paper", "B", "T168: sealed envelopes are described. The AI said allocation was not hidden."),
+    row("Eligibility criteria (not in the score)", "E", "T178: criteria are listed, but PEDro says No. PEDro also asks where patients came from."),
+    row("Limit or time point judged differently", "C", "T073: 95% stayed until the end of treatment, 79% until week 8.")],
+    Object.assign({}, TB, { x: 0.45, y: 1.4, w: 9.1, colW: [3.1, 0.8, 5.2], fontSize: 14, rowH: [0.34, 0.58, 0.58, 0.58, 0.58, 0.58] }));
+  T(s, "Categories: first reading with AI support (Claude); our physiotherapists still have to confirm them.", { x: 0.45, y: 4.95, w: 8.6, h: 0.25, fontSize: 11, color: MUTED });
+  s.addNotes(`The final system is Gemini 3.8 Flash with the full paper: ${fFull.N} trials, 11 items, ${answers} answers. The largest group is over-generous answers, mostly item 9, intention to treat (${ERR.filter((r) => r.item === "9").length} errors in total). In ${n("D")} cases the paper is unclear or supports the AI, so the PEDro label should be checked again; we still count them as errors. Gemini 4 Carbon makes ${ERR.filter((r) => r.second_model_same_error === "1").length} of the same ${ERR.length} errors, so a larger model does not solve this. Next step for the prompt: add PEDro's own rules for items 1, 3 and 9. Full list: results/run2/error_analysis_pedro_fulltext.csv.`);
 }
 
 // ---------- 6. Result 2 ----------
@@ -232,6 +295,18 @@ appSlide("Appendix A1 · Abstract", [["Can an AI model rate telerehabilitation t
     { x: 0.45, y: 3.5, w: 9.1, h: 1.6, fontSize: 14, color: MUTED });
 }
 
+if (EXT) {
+  const s = appSlide(`Appendix A2 · Error analysis: the ${ERR.length} errors by PEDro item`, []);
+  const items = [["1", "Eligibility criteria (not scored)"], ["2", "Random allocation"], ["3", "Hidden allocation"], ["4", "Similar groups at start"], ["7", "Blinded assessors"], ["8", "Follow-up over 85%"], ["9", "Intention to treat"], ["11", "Point and spread values"]];
+  const codes = ["A", "D", "B", "E", "C"], cnt = (f) => { const k = ERR.filter(f).length; return { text: k ? String(k) : "–", options: { align: "center" } }; };
+  const hc = (t) => ({ text: t, options: { bold: true, color: WHITE, fill: { color: NAVY }, align: "center" } }), bold = (c) => { c.options.bold = true; return c; };
+  s.addTable([[H("Item"), ...["Yes, not stated", "Paper unclear / supports AI", "Missed in paper", "Criteria listed", "Limit / time point", "Total", "AI Yes, PEDro No", "AI No, PEDro Yes"].map(hc)],
+    ...items.map(([k, t]) => [`${k}  ${t}`, ...codes.map((c) => cnt((r) => r.item === k && r.code === c)), bold(cnt((r) => r.item === k)), cnt((r) => r.item === k && r.type === "FP"), cnt((r) => r.item === k && r.type === "FN")]),
+    [{ text: "Total", options: { bold: true } }, ...codes.map((c) => bold(cnt((r) => r.code === c))), bold(cnt(() => true)), bold(cnt((r) => r.type === "FP")), bold(cnt((r) => r.type === "FN"))]],
+    Object.assign({}, TB, { x: 0.45, y: 0.8, w: 9.1, colW: [2.3, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85, 0.85], fontSize: 11, rowH: 0.35 }));
+  T(s, "Items 5, 6 and 10 have no errors. Every error with its reason: results/run2/error_analysis_pedro_fulltext.csv", { x: 0.45, y: 4.85, w: 8.6, h: 0.3, fontSize: 11, color: MUTED });
+}
+
 appSlide("Appendix A3 · Changes since the mid-project", [
   ["Question", "Extended. The first question was whether the AI beats a constant guess of 6 by at least 0.5 points from the abstract: it does not. We added full texts and TIDieR.", 0.55, 12],
   ["Data", `Same frozen split. The AI has now rated all ${all.N} trials from the abstract and ${fFull.N} from the full text (27 development, 13 pilot). One PEDro record (T060) carries the abstract of another trial; it was kept.`, 0.55, 12],
@@ -265,5 +340,5 @@ appSlide("Appendix A6 · Contributions and AI use", [
   ["AI tools", "Claude (Anthropic): code drafting, analysis scripts, error categorisation support, slides and text editing. ChatGPT/Codex: proposal drafting. Gemini 3.8 Flash and Gemini 4 Carbon: the systems under test.", 0.65, 12],
 ]);
 
-const out = process.argv[2] || path.join(__dirname, "Team21_Final.pptx");
+const out = process.argv.slice(2).find((a) => !a.startsWith("--")) || path.join(__dirname, EXT ? "Team21_Final_extended.pptx" : "Team21_Final.pptx");
 pres.writeFile({ fileName: out }).then(() => console.log("wrote", out));
