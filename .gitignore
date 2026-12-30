@@ -16,3 +16,5 @@ results/run2/raw_*.jsonl
 results/run2/Quotes_check.csv
 results/final_summary.xlsx
 *.local.xlsx
+# team summary: local only
+results/takim_ozeti.*

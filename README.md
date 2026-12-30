@@ -280,8 +280,7 @@ run and are unchanged. The 26 dev trials of the first run are reused, not re-run
 ![PEDro error by model](results/figures/5_models_pedro.png)
 ![TIDieR agreement by model](results/figures/6_models_tidier.png)
 
-All tables: [`results/final_summary.md`](results/final_summary.md). Turkish summary for the team:
-[`results/takim_ozeti.md`](results/takim_ozeti.md).
+All tables: [`results/final_summary.md`](results/final_summary.md).
 
 **Limits:** the 40 full-text trials are dev and pilot trials, not test trials. One run per trial and model. The AI may have
 seen some papers during its training. All 435 AI quotes were searched in the PDFs: 383 were found word for word; the other
